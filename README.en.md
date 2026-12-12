@@ -10,7 +10,7 @@
 **[Get it by email](https://ai-turn.github.io/security-news/en/#subscribe)** · [Site](https://ai-turn.github.io/security-news/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 35](https://img.shields.io/badge/Today-35-60646c)](news/2026-12-12.en.md) [![Exploited 1](https://img.shields.io/badge/Exploited-1-ce2c31)](news/2026-12-12.en.md) [![Total 145](https://img.shields.io/badge/Total-145-60646c)](news/) [![Updated 12-13 00:20 KST](https://img.shields.io/badge/Updated-12--13%2000%3A20%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
+[![Today 7](https://img.shields.io/badge/Today-7-60646c)](news/2026-12-13.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-13.en.md) [![Total 152](https://img.shields.io/badge/Total-152-60646c)](news/) [![Updated 12-13 08:30 KST](https://img.shields.io/badge/Updated-12--13%2008%3A30%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -18,36 +18,28 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/security-news/en/#mail"><img src="assets/mail-2026-12-12.png" width="600" alt="The top of the Korean email sent on Dec 12"></a><br>
-<em>The email sent on Dec 12. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/security-news/en/#mail"><img src="assets/mail-2026-12-13.png" width="600" alt="The top of the Korean email sent on Dec 13"></a><br>
+<em>The email sent on Dec 13. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 12
+## Vulnerabilities for Dec 13
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 35 new vulnerabilities on Dec 12, these come first: 1 actively exploited and 9 Critical. The full list is in the [daily list](news/2026-12-12.en.md).
+Of the 7 new vulnerabilities on Dec 13, these come first: 1 Critical, 3 High and 1 with no score. The full list is in the [daily list](news/2026-12-13.en.md).
 
-- <img src="https://img.shields.io/badge/9.1-ce2c31" alt="9.1 Critical"> **Vite** · Actively exploited<br>A crafted module identifier lets an unauthenticated remote attacker inject and run arbitrary code.<br><sub>[CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)</sub>
+- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **@convex-dev/auth**<br>In some configurations, repeatedly guessing email or phone verification codes can let an attacker sign in to another user's account.<br><sub>[GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) · Fixed in: 0.0.98</sub>
 
-- <img src="https://img.shields.io/badge/9.9-ce2c31" alt="9.9 Critical"> **kubeflow/hub**<br>The Istio access policy does not validate tokens, allowing users in other namespaces to read, change, or delete registered models and their files.<br><sub>[CVE-2026-63631](https://nvd.nist.gov/vuln/detail/CVE-2026-63631) · Fixed in: 0.3.11</sub>
+- 8.7 **convex**<br>A website visited while the development server runs in anonymous mode can read admin keys and run code on the developer's computer.<br><sub>[GHSA-p8mc-r577-q897](https://github.com/advisories/GHSA-p8mc-r577-q897) · Fixed in: 1.41.0</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **Microsoft.NETCore.App.Runtime.win-arm64**<br>On Windows, a QUIC connection path update can reuse freed memory, allowing remote code execution.<br><sub>[GHSA-xgmw-vgg5-rr4v](https://github.com/advisories/GHSA-xgmw-vgg5-rr4v) · Fixed in: 10.0.16, 11.0.1</sub>
+- 8.5 **snipe/snipe-it**<br>With default settings, a user who belongs to no company can access another company's items, delete checkout acceptances, or send reminder emails.<br><sub>[CVE-2026-130175](https://nvd.nist.gov/vuln/detail/CVE-2026-130175) · Fixed in: 8.8.0</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **microsoft.native.quic.msquic.schannel**<br>A QUIC connection path update can reuse freed memory, allowing an unauthorized attacker to run code over a network.<br><sub>[CVE-2026-135352](https://nvd.nist.gov/vuln/detail/CVE-2026-135352) · Fixed in: 2.5.14, 2.6.5</sub>
+- 8.1 **Microsoft.NETCore.App.Runtime.win-arm64**<br>On Windows, a QUIC connection path update can reference memory that has already been freed, allowing code execution over the network.<br><sub>[GHSA-g8h8-gjm6-rcx9](https://github.com/advisories/GHSA-g8h8-gjm6-rcx9) · Fixed in: 10.0.16, 11.0.1</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **spiral/framework**<br>With the default file-based session handler, a crafted session cookie can write a file outside the session directory.<br><sub>[CVE-2026-77402](https://nvd.nist.gov/vuln/detail/CVE-2026-77402) · Fixed in: 3.13.1, 3.17.1</sub>
-
-- <img src="https://img.shields.io/badge/9.4-ce2c31" alt="9.4 Critical"> **Citrix**<br>Citrix fixed 12 flaws in NetScaler SVM, NetScaler ADC, and NetScaler Gateway. They include flaws that write data outside the intended memory area.<br><sub>[CVE-2026-141110](https://nvd.nist.gov/vuln/detail/CVE-2026-141110) · Fixed in: NetScaler SVM 13.1-64.43, 14.1-73.64</sub>
-
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **akuity/kargo**<br>A user allowed to manage project access rules can gain higher privileges by creating or changing resources through the generic API.<br><sub>[CVE-2026-77624](https://nvd.nist.gov/vuln/detail/CVE-2026-77624) · Fixed in: 1.9.10, 1.10.9, 1.11.12</sub>
-
-- <img src="https://img.shields.io/badge/9.2-ce2c31" alt="9.2 Critical"> **GeoServer**<br>The GeoServer team fixed five flaws in GeoServer. They include a flaw that allows code injection.<br><sub>[CVE-2026-129245](https://nvd.nist.gov/vuln/detail/CVE-2026-129245) · Fixed in: 2.27.7, 2.28.6, 3.0.2</sub>
-
-- <img src="https://img.shields.io/badge/9.0-ce2c31" alt="9.0 Critical"> **@circleci/mcp-server-circleci**<br>When request authentication is disabled, someone with network access can forge headers and run code in the organization's CI environment.<br><sub>[CVE-2026-95858](https://nvd.nist.gov/vuln/detail/CVE-2026-95858) · Fixed in: 0.19.2</sub>
+- No score **텔레그램 Mini App**<br>Entering a Telegram login code on a fake Mini App page gives attackers control of the account and spreads the same phishing message to other chats.<br><sub>No CVE</sub>
 <!-- top:end -->
 
 ## Daily lists
@@ -55,6 +47,7 @@ Of the 35 new vulnerabilities on Dec 12, these come first: 1 actively exploited 
 <!-- news:start -->
 ### December 2026
 
+- [Dec 13](news/2026-12-13.en.md): @convex-dev/auth and 6 more, including 1 Critical and 5 High
 - [Dec 12](news/2026-12-12.en.md): Vite and 34 more, including 9 Critical and 25 High
 - [Dec 11](news/2026-12-11.en.md): Fortinet FortiAnalyzer and FortiManager and 25 more, including 4 Critical and 16 High
 - [Dec 10](news/2026-12-10.en.md): Microsoft .NET Framework and 41 more, including 11 Critical and 24 High
@@ -76,11 +69,11 @@ All daily lists are in the [news folder](news/).
 <!-- sources:start -->
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>2</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>1</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>1</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>29</td></tr>
-<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>3</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>6</td></tr>
+<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
 </table>
 <!-- sources:end -->
 

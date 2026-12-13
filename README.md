@@ -10,7 +10,7 @@
 **[메일로 받기](https://ai-turn.github.io/security-news/#subscribe)** · [사이트](https://ai-turn.github.io/security-news/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 7건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-7%EA%B1%B4-60646c)](news/2026-12-13.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-60646c)](news/2026-12-13.md) [![누적 314건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-314%EA%B1%B4-60646c)](news/) [![갱신 12-13 10:05 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--13%2010%3A05%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
+[![오늘 7건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-7%EA%B1%B4-60646c)](news/2026-12-13.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-60646c)](news/2026-12-13.md) [![누적 314건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-314%EA%B1%B4-60646c)](news/) [![갱신 12-13 14:38 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--13%2014%3A38%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -29,7 +29,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
 
 <!-- top:start -->
-12월 13일 새 취약점 7건 가운데 Critical 1건, High 3건, 점수가 없는 1건을 먼저 보여 줍니다. 전체는 [날짜별 목록](news/2026-12-13.md)에 있습니다.
+12월 13일 새 취약점 7건 가운데 Critical 1건, High 3건, 점수가 없는 1건을 먼저 보여 줍니다. [전체 목록 보기](news/2026-12-13.md)
 
 - <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **@convex-dev/auth**<br>일부 설정에서 이메일이나 전화 인증 코드를 반복해서 추측하는 공격에 사용자 계정이 넘어갑니다.<br><sub>[GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) · 수정 버전: 0.0.98</sub>
 

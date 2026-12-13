@@ -10,7 +10,7 @@
 **[Get it by email](https://ai-turn.github.io/security-news/en/#subscribe)** · [Site](https://ai-turn.github.io/security-news/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 7](https://img.shields.io/badge/Today-7-60646c)](news/2026-12-13.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-13.en.md) [![Total 152](https://img.shields.io/badge/Total-152-60646c)](news/) [![Updated 12-13 10:05 KST](https://img.shields.io/badge/Updated-12--13%2010%3A05%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
+[![Today 7](https://img.shields.io/badge/Today-7-60646c)](news/2026-12-13.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-13.en.md) [![Total 152](https://img.shields.io/badge/Total-152-60646c)](news/) [![Updated 12-13 14:38 KST](https://img.shields.io/badge/Updated-12--13%2014%3A38%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -29,7 +29,7 @@ New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 7 new vulnerabilities on Dec 13, these come first: 1 Critical, 3 High and 1 with no score. The full list is in the [daily list](news/2026-12-13.en.md).
+Of the 7 new vulnerabilities on Dec 13, these come first: 1 Critical, 3 High and 1 with no score. [See full list](news/2026-12-13.en.md)
 
 - <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **@convex-dev/auth**<br>In some configurations, repeatedly guessing email or phone verification codes can let an attacker sign in to another user's account.<br><sub>[GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) · Fixed in: 0.0.98</sub>
 

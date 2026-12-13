@@ -290,8 +290,7 @@ button:disabled { background: var(--color-bg-muted); color: var(--color-text-sec
    and moves it up (a transform) to bring a part near the frame's top: it never scrolls inside */
 .open iframe { display: block; flex: none; width: 100%; border: 0; }
 .get { padding-top: 64px; text-align: center; }
-.get h3 { margin: 0; color: var(--color-text); font-size: 1.75rem; font-weight: 750; letter-spacing: -.03em; line-height: 1.3; }
-.get .signup { margin: 20px auto 0; }
+.get .signup { margin: 0 auto; }
 /* a phone: the phone already fills the width, so it only drops its bezel as the email opens; a shorter track */
 @media (max-width: 600px) {
   .scene::after { height: var(--track-narrow); }
@@ -300,7 +299,6 @@ button:disabled { background: var(--color-bg-muted); color: var(--color-text-sec
     margin: calc(6px - 6px * var(--c)) 0 calc(6px + 6px * var(--c) + (var(--fh) - var(--ph)) * (1 - var(--c)));
     box-shadow: 0 0 0 calc(6px - 6px * var(--c)) var(--color-phone); }
   .cap { height: 2.8em; font-size: 1rem; }
-  .get h3 { font-size: 1.375rem; }
 }
 /* reduced motion: no scene; the notifications are a plain list of buttons over the latest email, open at full size
    and full height in the page's flow */
@@ -332,7 +330,7 @@ section > h2, #mail h2 { margin: 0 0 8px; font-size: 2.125rem; letter-spacing: -
 .days th a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .days td { color: var(--color-text-secondary); line-height: 1.6; }
 
-/* the FAQ's first entry, 어디에서 모으나요: closed by default, the five names under the question; the table inside */
+/* the FAQ's first entry, 수집 출처: closed by default, the five names under the question; the table inside */
 .src small { display: block; margin-top: 2px; color: var(--color-text-muted); font-size: 0.8125rem; font-weight: 400; }
 .sources { width: 100%; border-collapse: collapse; margin: 4px 0 8px; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 .sources th, .sources td { text-align: left; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--color-border-subtle); vertical-align: top; }
@@ -404,7 +402,7 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 <body>
 <nav class="wrap" id="top">
 <a class="brand" href="#top"><img src="assets/favicon.svg?v=8ca1865e" alt="" width="26" height="26">보안 취약점 브리핑</a>
-<div class="links"><a href="#today" aria-current="location">오늘</a><a href="#archive">날짜별 목록</a><a href="#mail">보내는 메일</a><a href="#sources">자주 묻는 질문</a></div>
+<div class="links"><a href="#today" aria-current="location">오늘</a><a href="#archive">날짜별 목록</a><a href="#mail">보내는 메일</a><a href="#sources">안내</a></div>
 <p class="lang"><span aria-current="page">KO</span><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a></p>
 <a class="gh" href="https://github.com/ai-turn/security-news" aria-label="GitHub 저장소"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
 </nav>
@@ -432,7 +430,7 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 <li><span class="sc high">8.5</span><div><b>snipe/snipe-it</b><small>CVE-2026-130175</small></div></li>
 <li><span class="sc high">8.1</span><div><b>Microsoft.NETCore.App.Runtime.win-arm64</b><small>GHSA-g8h8-gjm6-rcx9</small></div></li>
 </ol>
-<a class="ft" href="#today">나머지 3건은 아래 오늘 목록에서 봅니다 ↓</a>
+<a class="ft" href="#today">전체 목록 보기 ↓</a>
 </aside>
 </header>
 </div>
@@ -480,7 +478,6 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 </div>
 </div>
 <div class="get wrap">
-<h3>이 메일을 받아 보세요</h3>
 <form class="signup embeddable-buttondown-form" action="https://buttondown.com/api/emails/embed-subscribe/ai-turn" method="post">
 <label class="sr" for="bd-email-mail">이메일 주소</label>
 <div>
@@ -495,7 +492,6 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 <section id="archive" class="wrap">
 <p class="label">03 · 날짜별 목록</p>
 <h2>지난 브리핑</h2>
-<p class="lead">날짜를 누르면 그날 공개된 취약점 전체가 나옵니다.</p>
 <div class="month">
 <h3>2026년 12월</h3>
 <table class="days"><tbody>
@@ -516,11 +512,11 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 </div>
 </section>
 <section id="sources" class="wrap">
-<p class="label">04 · 자주 묻는 질문</p>
-<h2>궁금한 점</h2>
+<p class="label">04 · 안내</p>
+<h2>이용 안내</h2>
 <div id="faq">
 <details class="src">
-<summary><span>어디에서 모으나요<small>KISA 보호나라 · CISA KEV · CISA 보안 권고 · GitHub Advisory · JVN iPedia</small></span></summary>
+<summary><span>수집 출처<small>KISA 보호나라 · CISA KEV · CISA 보안 권고 · GitHub Advisory · JVN iPedia</small></span></summary>
 <table class="sources">
 <thead><tr><th scope="col">출처</th><th scope="col">지역과 수집 범위</th><th scope="col">오늘</th></tr></thead>
 <tbody>
@@ -533,15 +529,15 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 </table>
 </details>
 <details>
-<summary>무엇을 보내나요</summary>
+<summary>메일 내용</summary>
 <p>취약점마다 점수, 대상 제품, CVE 번호, 한국어 요약, 수정 버전, 원문 링크가 들어 있습니다. 실제 악용 확인(CISA KEV) 취약점이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.</p>
 </details>
 <details>
-<summary>언제 보내나요</summary>
+<summary>발송 시간</summary>
 <p>한국 시간으로 아침에 하루 한 통 보냅니다. 새 취약점이 있는 날에만 보냅니다.</p>
 </details>
 <details>
-<summary>해지는 어떻게 하나요</summary>
+<summary>구독 해지</summary>
 <p>언제든 해지할 수 있습니다. 메일 맨 아래에 있는 구독 해지 링크를 누르면 따로 연락하지 않아도 바로 해지됩니다.</p>
 </details>
 </div>
@@ -551,7 +547,7 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 <div class="wrap">
 <p class="fb"><b><img src="assets/favicon.svg?v=8ca1865e" alt="" width="22" height="22">보안 취약점 브리핑</b><span lang="en">VULNERABILITY BRIEFING · DAILY 08:30 KST</span></p>
 <p>매일, 공개되는 보안 취약점을 확인합니다. 요약은 자동으로 작성하므로 틀리거나 빠진 내용이 있을 수 있습니다. 조치할 때는 원문 권고를 꼭 확인해 주세요.</p>
-<p>마지막 갱신은 2026-12-13 10:05(한국 시간)입니다. 날짜별 목록은 <a href="https://github.com/ai-turn/security-news">GitHub 저장소</a>에 있습니다.</p>
+<p>마지막 갱신은 2026-12-13 14:38(한국 시간)입니다. 날짜별 목록은 <a href="https://github.com/ai-turn/security-news">GitHub 저장소</a>에 있습니다.</p>
 </div>
 </footer>
 <script>

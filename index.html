@@ -178,7 +178,7 @@ button:disabled { background: var(--color-bg-muted); color: var(--color-text-sec
 .brief .ft:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* the globe: a whole sphere behind the briefing card, large and soft, fading out above today's list; absolutely
-   placed, so it never shifts layout. A line map: soft land, thin coasts, faint indigo signals.
+   placed, so it never shifts layout; it starts under the nav (outside .top), so nothing passes behind the links. A line map: soft land, thin coasts, faint indigo signals.
    The mask reads only alpha: black and transparent there are coverage, not colors */
 .top { position: relative; }
 .top > :not(.globe) { position: relative; }
@@ -187,8 +187,8 @@ button:disabled { background: var(--color-bg-muted); color: var(--color-text-sec
 .globe canvas { position: absolute; left: calc(50% + 330px); top: -30px; width: 900px; aspect-ratio: 1; transform: translateX(-50%);
   opacity: 0; transition: opacity 1.2s ease; }
 .globe canvas.on { opacity: .45; }
-/* a paper halo, as on a printed map, keeps the nav and headline legible where coastlines cross them */
-.top nav .brand, .top nav .links a, .masthead h1, .sub, .eyebrow { text-shadow: 0 0 3px var(--color-bg), 0 0 3px var(--color-bg); }
+/* a paper halo, as on a printed map, keeps the headline legible where coastlines cross it */
+.masthead h1, .sub, .eyebrow { text-shadow: 0 0 3px var(--color-bg), 0 0 3px var(--color-bg); }
 
 /* today's list: the issue itself, under a heavy rule */
 #today h2 { font-size: 2.125rem; line-height: 1.25; letter-spacing: -.035em; font-weight: 800; margin: 0; }
@@ -332,12 +332,8 @@ section > h2, #mail h2 { margin: 0 0 8px; font-size: 2.125rem; letter-spacing: -
 .days th a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .days td { color: var(--color-text-secondary); line-height: 1.6; }
 
-/* sources: closed by default, the five names on its one row; the table inside */
-.src { margin-top: 18px; border: 1px solid var(--color-border-subtle); border-radius: 10px; padding: 0 16px; }
-.src > summary { padding: 14px 0; font-size: 0.875rem; font-weight: 600; }
-.src > summary span { flex: none; margin-left: auto; color: var(--color-text-secondary); font-weight: 400; }
-.src > summary::after { font-size: 1rem; }
-.src[open] > summary { border-bottom: 1px solid var(--color-border-subtle); }
+/* the FAQ's first entry, 어디에서 모으나요: closed by default, the five names under the question; the table inside */
+.src small { display: block; margin-top: 2px; color: var(--color-text-muted); font-size: 0.8125rem; font-weight: 400; }
 .sources { width: 100%; border-collapse: collapse; margin: 4px 0 8px; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 .sources th, .sources td { text-align: left; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--color-border-subtle); vertical-align: top; }
 .sources thead th { font-size: 0.8125rem; font-weight: 650; color: var(--color-text-muted); }
@@ -348,7 +344,7 @@ section > h2, #mail h2 { margin: 0 0 8px; font-size: 2.125rem; letter-spacing: -
 .sources tr > :last-child { padding-right: 0; }
 .sources tbody tr:last-child > * { border-bottom: 0; }
 
-/* FAQ: hairlines only, right under the sources */
+/* FAQ: hairlines only, right under the heading */
 #faq { margin-top: 18px; border-top: 1px solid var(--color-border-subtle); }
 #faq details { border-bottom: 1px solid var(--color-border-subtle); }
 summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
@@ -401,20 +397,19 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
   .why p { font-size: 0.875rem; }
   main > section + section { margin-top: 96px; }
   .sources { font-size: 0.8125rem; }
-  .src > summary span { display: none; }  /* the + says it */
   footer { margin-top: 96px; padding: 32px 0 36px; }
 }
 </style>
 </head>
 <body>
-<div class="top">
-<div class="globe" aria-hidden="true"><canvas></canvas></div>
 <nav class="wrap" id="top">
 <a class="brand" href="#top"><img src="assets/favicon.svg?v=8ca1865e" alt="" width="26" height="26">보안 취약점 브리핑</a>
-<div class="links"><a href="#today" aria-current="location">오늘</a><a href="#archive">날짜별 목록</a><a href="#mail">보내는 메일</a><a href="#sources">수집 출처</a></div>
+<div class="links"><a href="#today" aria-current="location">오늘</a><a href="#archive">날짜별 목록</a><a href="#mail">보내는 메일</a><a href="#sources">자주 묻는 질문</a></div>
 <p class="lang"><span aria-current="page">KO</span><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a></p>
 <a class="gh" href="https://github.com/ai-turn/security-news" aria-label="GitHub 저장소"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
 </nav>
+<div class="top">
+<div class="globe" aria-hidden="true"><canvas></canvas></div>
 <header class="masthead wrap" id="subscribe">
 <div>
 <p class="eyebrow">DAILY 08:30 KST</p>
@@ -521,10 +516,11 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 </div>
 </section>
 <section id="sources" class="wrap">
-<p class="label">04 · 수집 출처</p>
-<h2>어디에서 모으나요</h2>
+<p class="label">04 · 자주 묻는 질문</p>
+<h2>궁금한 점</h2>
+<div id="faq">
 <details class="src">
-<summary>KISA 보호나라 · CISA KEV · CISA 보안 권고 · GitHub Advisory · JVN iPedia <span>펼치기</span></summary>
+<summary><span>어디에서 모으나요<small>KISA 보호나라 · CISA KEV · CISA 보안 권고 · GitHub Advisory · JVN iPedia</small></span></summary>
 <table class="sources">
 <thead><tr><th scope="col">출처</th><th scope="col">지역과 수집 범위</th><th scope="col">오늘</th></tr></thead>
 <tbody>
@@ -536,8 +532,6 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 </tbody>
 </table>
 </details>
-<div id="faq">
-<h3 class="sr">자주 묻는 질문</h3>
 <details>
 <summary>무엇을 보내나요</summary>
 <p>취약점마다 점수, 대상 제품, CVE 번호, 한국어 요약, 수정 버전, 원문 링크가 들어 있습니다. 실제 악용 확인(CISA KEV) 취약점이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.</p>
@@ -557,7 +551,7 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 <div class="wrap">
 <p class="fb"><b><img src="assets/favicon.svg?v=8ca1865e" alt="" width="22" height="22">보안 취약점 브리핑</b><span lang="en">VULNERABILITY BRIEFING · DAILY 08:30 KST</span></p>
 <p>매일, 공개되는 보안 취약점을 확인합니다. 요약은 자동으로 작성하므로 틀리거나 빠진 내용이 있을 수 있습니다. 조치할 때는 원문 권고를 꼭 확인해 주세요.</p>
-<p>마지막 갱신은 2026-12-13 08:30(한국 시간)입니다. 날짜별 목록은 <a href="https://github.com/ai-turn/security-news">GitHub 저장소</a>에 있습니다.</p>
+<p>마지막 갱신은 2026-12-13 10:05(한국 시간)입니다. 날짜별 목록은 <a href="https://github.com/ai-turn/security-news">GitHub 저장소</a>에 있습니다.</p>
 </div>
 </footer>
 <script>

@@ -10,7 +10,7 @@
 **[Get it by email](https://ai-turn.github.io/security-news/en/#subscribe)** · [Site](https://ai-turn.github.io/security-news/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 7](https://img.shields.io/badge/Today-7-60646c)](news/2026-12-13.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-13.en.md) [![Total 152](https://img.shields.io/badge/Total-152-60646c)](news/) [![Updated 12-13 14:50 KST](https://img.shields.io/badge/Updated-12--13%2014%3A50%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
+[![Today 0](https://img.shields.io/badge/Today-0-60646c)](news/2026-12-14.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-14.en.md) [![Total 152](https://img.shields.io/badge/Total-152-60646c)](news/) [![Updated 12-14 08:30 KST](https://img.shields.io/badge/Updated-12--14%2008%3A30%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -23,23 +23,13 @@ New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date 
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 13
+## Vulnerabilities for Dec 14
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 7 new vulnerabilities on Dec 13, these come first: 1 Critical, 3 High and 1 with no score. [See full list](news/2026-12-13.en.md)
-
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **@convex-dev/auth**<br>In some configurations, repeatedly guessing email or phone verification codes can let an attacker sign in to another user's account.<br><sub>[GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) · Fixed in: 0.0.98</sub>
-
-- 8.7 **convex**<br>A website visited while the development server runs in anonymous mode can read admin keys and run code on the developer's computer.<br><sub>[GHSA-p8mc-r577-q897](https://github.com/advisories/GHSA-p8mc-r577-q897) · Fixed in: 1.41.0</sub>
-
-- 8.5 **snipe/snipe-it**<br>With default settings, a user who belongs to no company can access another company's items, delete checkout acceptances, or send reminder emails.<br><sub>[CVE-2026-130175](https://nvd.nist.gov/vuln/detail/CVE-2026-130175) · Fixed in: 8.8.0</sub>
-
-- 8.1 **Microsoft.NETCore.App.Runtime.win-arm64**<br>On Windows, a QUIC connection path update can reference memory that has already been freed, allowing code execution over the network.<br><sub>[GHSA-g8h8-gjm6-rcx9](https://github.com/advisories/GHSA-g8h8-gjm6-rcx9) · Fixed in: 10.0.16, 11.0.1</sub>
-
-- No score **텔레그램 Mini App**<br>Entering a Telegram login code on a fake Mini App page gives attackers control of the account and spreads the same phishing message to other chats.<br><sub>No CVE</sub>
+No new vulnerabilities were published today. See the list for [Dec 13](news/2026-12-13.en.md).
 <!-- top:end -->
 
 ## Daily lists
@@ -47,6 +37,7 @@ Of the 7 new vulnerabilities on Dec 13, these come first: 1 Critical, 3 High and
 <!-- news:start -->
 ### December 2026
 
+- [Dec 14](news/2026-12-14.en.md): No new vulnerabilities
 - [Dec 13](news/2026-12-13.en.md): @convex-dev/auth and 6 more, including 1 Critical and 5 High
 - [Dec 12](news/2026-12-12.en.md): Vite and 34 more, including 9 Critical and 25 High
 - [Dec 11](news/2026-12-11.en.md): Fortinet FortiAnalyzer and FortiManager and 25 more, including 4 Critical and 16 High
@@ -69,10 +60,10 @@ All daily lists are in the [news folder](news/).
 <!-- sources:start -->
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>1</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>6</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
 </table>
 <!-- sources:end -->

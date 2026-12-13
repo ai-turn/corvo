@@ -55,7 +55,7 @@
      steps a role uses. Nothing outside this block names them */
   --slate-1: #fcfcfd; --slate-2: #f9f9fb; --slate-5: #e0e1e6; --slate-6: #d9d9e0; --slate-7: #cdced6; --slate-9: #8b8d98;
   --slate-11: #60646c; --slate-12: #1c2024;
-  --indigo-3: #edf2fe; --indigo-9: #3e63dd; --indigo-10: #3358d4;
+  --indigo-9: #3e63dd; --indigo-10: #3358d4;
   --red-11: #ce2c31;
   /* roles: the only colors the page and the globe use (WCAG 2 contrast, measured on bg / bg-subtle) */
   --color-bg: var(--slate-1);
@@ -71,10 +71,9 @@
   --color-field-border: var(--slate-9);     /* 3.2:1 on field-bg and bg: the input's edge needs 3:1 */
   /* the one accent, Radix indigo: where the eye goes next (the section labels, the current page link, the dates,
      the more links), the title's two words, the button and the focus ring. Never an alarm */
-  --color-accent: var(--indigo-9);          /* 5.1:1 / 4.9:1, 4.6:1 on accent-subtle */
+  --color-accent: var(--indigo-9);          /* 5.1:1 / 4.9:1 */
   --color-accent-solid: var(--indigo-9);    /* the buttons */
   --color-accent-solid-hover: var(--indigo-10);
-  --color-accent-subtle: var(--indigo-3);   /* the briefing card's footer */
   --color-focus-ring: var(--indigo-9);      /* 5.1:1 / 4.9:1 */
   --color-solid: var(--slate-12);           /* the KEV chip, the language switch, selection, the footer */
   --color-solid-hover: var(--slate-11);
@@ -158,23 +157,25 @@ button:hover { background: var(--color-accent-solid-hover); }
 button:active { transform: translateY(1px); }
 button:disabled { background: var(--color-bg-muted); color: var(--color-text-secondary); cursor: not-allowed; }
 
-/* 오늘의 브리핑: the day's first four, KEV first; frosted paper over the globe */
-.brief { border: 1px solid var(--color-border-subtle); border-radius: 14px; overflow: hidden;
-  background: color-mix(in srgb, var(--color-bg) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-  box-shadow: 0 20px 50px color-mix(in srgb, var(--color-text) 10%, transparent); }
-.brief .hd { display: flex; align-items: center; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--color-border-subtle); }
+/* 오늘의 브리핑: the day's first four, KEV first. One opaque surface over the globe, as the cards over the colored
+   backdrop of radix-ui.com/themes: the header and the rows share it, hairlines between the rows stop at the content's
+   edge, as on GitHub's advisory list, and the link to the whole list is plain text under the last row, in the rows'
+   alignment, as GitHub's "+ N contributors" under a repo's sidebar lists */
+.brief { padding: 4px 20px 16px; border: 1px solid var(--color-border-subtle); border-radius: 14px; background: var(--color-bg);
+  box-shadow: 0 20px 50px color-mix(in srgb, var(--color-text) 8%, transparent); }
+.brief .hd { display: flex; align-items: center; gap: 8px; padding: 14px 0 12px; }
 .brief .hd img { flex: none; }
 .brief h2 { margin: 0; font-size: 0.8125rem; font-weight: 700; line-height: 1.4; }
 .brief .hd span { margin-left: auto; color: var(--color-text-muted); font: 500 0.71875rem/1.4 var(--font-mono); white-space: nowrap; }
 .brief ol { list-style: none; margin: 0; padding: 0; }
-.brief li { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 8px; padding: 12px 16px;
-  border-bottom: 1px solid var(--color-border-subtle); font-size: 0.8125rem; line-height: 1.45; }
+.brief li { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 8px; padding: 12px 0;
+  border-top: 1px solid var(--color-border-subtle); font-size: 0.8125rem; line-height: 1.45; }
 .brief li .sc { font-size: 0.875rem; line-height: 1.45; }
 .brief li b { font-weight: 700; }
 .brief li small { display: block; margin-top: 3px; color: var(--color-text-muted); font: 500 0.6875rem/1.4 var(--font-mono); }
 .brief .kev { margin-left: 4px; font-size: 0.65625rem; }
-.brief .ft { display: block; padding: 10px 16px; background: var(--color-accent-subtle); color: var(--color-accent); font-size: 0.75rem;
-  font-weight: 600; text-decoration: none; }
+.brief .ft { display: inline-block; margin-top: 4px; color: var(--color-accent); font-size: 0.8125rem; font-weight: 600;
+  text-decoration: none; }
 .brief .ft:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* the globe: a whole sphere behind the briefing card, large and soft, fading out above today's list; absolutely
@@ -389,7 +390,8 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
   .sub { font-size: 1rem; margin-top: 14px; }
   .globe canvas { bottom: -176px; width: 440px; }
   input[type=email] { font-size: 1rem; }
-  .brief li { padding: 11px 14px; }
+  .brief { padding: 2px 16px 14px; }
+  .brief li { padding: 11px 0; }
   #today h2, section > h2, #mail h2 { font-size: 1.625rem; }
   .it { grid-template-columns: 40px minmax(0, 1fr); gap: 4px 12px; }
   .why p { font-size: 0.875rem; }
@@ -547,7 +549,7 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 <div class="wrap">
 <p class="fb"><b><img src="assets/favicon.svg?v=8ca1865e" alt="" width="22" height="22">보안 취약점 브리핑</b><span lang="en">VULNERABILITY BRIEFING · DAILY 08:30 KST</span></p>
 <p>매일, 공개되는 보안 취약점을 확인합니다. 요약은 자동으로 작성하므로 틀리거나 빠진 내용이 있을 수 있습니다. 조치할 때는 원문 권고를 꼭 확인해 주세요.</p>
-<p>마지막 갱신은 2026-12-13 14:38(한국 시간)입니다. 날짜별 목록은 <a href="https://github.com/ai-turn/security-news">GitHub 저장소</a>에 있습니다.</p>
+<p>마지막 갱신은 2026-12-13 14:50(한국 시간)입니다. 날짜별 목록은 <a href="https://github.com/ai-turn/security-news">GitHub 저장소</a>에 있습니다.</p>
 </div>
 </footer>
 <script>

@@ -4,7 +4,7 @@
 <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-mobile-dark.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-<img src="assets/banner.svg" alt="보안 취약점 브리핑: 매일, 공개되는 보안 취약점을 확인합니다." width="100%">
+<img src="assets/banner.svg" alt="코르보: 매일, 공개되는 보안 취약점을 확인합니다." width="100%">
 </picture>
 
 **[메일로 받기](https://ai-turn.github.io/security-news/#subscribe)** · [사이트](https://ai-turn.github.io/security-news/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
@@ -18,8 +18,8 @@
 KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜별로 정리합니다. 실제 공격에 쓰이는 취약점과 위험도가 높은 취약점은 아침마다 메일로 보냅니다.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/security-news/#mail"><img src="assets/mail-2026-12-13.png" width="600" alt="12월 13일에 보낸 메일의 윗부분"></a><br>
-<em>12월 13일에 보낸 메일</em></p>
+<p align="center"><a href="https://ai-turn.github.io/security-news/#mail"><img src="assets/mail-2026-12-13.png" width="600" alt="12월 13일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
+<em>12월 13일 취약점으로 만든 메일 미리보기</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->

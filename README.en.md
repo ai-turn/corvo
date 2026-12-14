@@ -1,10 +1,10 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-mobile-dark.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-<source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-<img src="assets/banner.svg" alt="Vulnerability Briefing: Check newly disclosed security vulnerabilities, every day." width="100%">
+<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-mobile-dark-en.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-en.svg">
+<source media="(max-width: 600px)" srcset="assets/banner-mobile-en.svg">
+<img src="assets/banner-en.svg" alt="Corvo: Check newly disclosed security vulnerabilities, every day." width="100%">
 </picture>
 
 **[Get it by email](https://ai-turn.github.io/security-news/en/#subscribe)** · [Site](https://ai-turn.github.io/security-news/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
@@ -18,8 +18,8 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/security-news/en/#mail"><img src="assets/mail-2026-12-13.png" width="600" alt="The top of the Korean email sent on Dec 13"></a><br>
-<em>The email sent on Dec 13. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/security-news/en/#mail"><img src="assets/mail-2026-12-13.png" width="600" alt="The top of a Korean email preview using Dec 13 vulnerabilities"></a><br>
+<em>Email preview using Dec 13 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->

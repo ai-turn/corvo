@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- Vulnerability Briefing mark (B2): indigo sheet, ink folded corner; the serif N's right stem rises into the fold -->
-  <path d="M7 2 H21.5 L30 10.5 V25 A5 5 0 0 1 25 30 H7 A5 5 0 0 1 2 25 V7 A5 5 0 0 1 7 2 Z" fill="#3e63dd"/>
-  <path d="M21.5 2 V7.5 A3 3 0 0 0 24.5 10.5 H30 Z" fill="#1c2024"/>
-  <path d="M8.4 10.2 H13.2 L21.3 21.6 V10.2 H23.3 V25.2 H21.1 L11.9 12.6 V22.6 A1.6 1.6 0 0 0 13.5 24.2 H13.9 V25.2 H8 V24.2 H8.4 A1.6 1.6 0 0 0 10 22.6 V12.4 L9.4 11.2 H8.4 Z" fill="#fcfcfd"/>
-  <path d="M21.3 10.4 V4.3 L23.3 6.3 V10.4 Z" fill="#fcfcfd"/>
+  <title>Corvo</title>
+  <rect width="32" height="32" rx="8" fill="#3e63dd"/>
+  <path transform="translate(4.4 4.7) scale(.043)" fill="#ffffff" fill-rule="evenodd" d="M378 54 C349 20 311 0 259 0 C155 0 65 75 20 177 C-5 233 -7 286 12 340 C45 438 147 526 279 526 C378 526 464 477 507 413 C463 429 402 428 353 410 C291 388 242 343 237 289 C229 231 262 180 313 150 C369 118 423 120 466 120 C496 120 519 122 537 130 C541 111 523 92 500 82 C468 68 425 64 389 57 C383 56 380 56 378 54 Z M311 66 A15 15 0 1 1 281 66 A15 15 0 1 1 311 66 Z"/>
 </svg>

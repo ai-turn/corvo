@@ -7,10 +7,10 @@
 <img src="assets/banner-en.svg" alt="Corvo: Check newly disclosed security vulnerabilities, every day." width="100%">
 </picture>
 
-**[Get it by email](https://ai-turn.github.io/security-news/en/#subscribe)** · [Site](https://ai-turn.github.io/security-news/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
+**[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 13](https://img.shields.io/badge/Today-13-60646c)](news/2026-12-15.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-15.en.md) [![Total 165](https://img.shields.io/badge/Total-165-60646c)](news/) [![Updated 12-15 08:30 KST](https://img.shields.io/badge/Updated-12--15%2008%3A30%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
+[![Today 13](https://img.shields.io/badge/Today-13-60646c)](news/2026-12-15.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-60646c)](news/2026-12-15.en.md) [![Total 165](https://img.shields.io/badge/Total-165-60646c)](news/) [![Updated 12-15 08:30 KST](https://img.shields.io/badge/Updated-12--15%2008%3A30%20KST-60646c)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -18,7 +18,7 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/security-news/en/#mail"><img src="assets/mail-2026-12-15.png" width="600" alt="The top of a Korean email preview using Dec 15 vulnerabilities"></a><br>
+<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-15.png" width="600" alt="The top of a Korean email preview using Dec 15 vulnerabilities"></a><br>
 <em>Email preview using Dec 15 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 

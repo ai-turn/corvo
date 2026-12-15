@@ -7,10 +7,10 @@
 <img src="assets/banner.svg" alt="코르보: 매일, 공개되는 보안 취약점을 확인합니다." width="100%">
 </picture>
 
-**[메일로 받기](https://ai-turn.github.io/security-news/#subscribe)** · [사이트](https://ai-turn.github.io/security-news/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
+**[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 13건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-13%EA%B1%B4-60646c)](news/2026-12-15.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-60646c)](news/2026-12-15.md) [![누적 327건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-327%EA%B1%B4-60646c)](news/) [![갱신 12-15 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--15%2008%3A30%20KST-60646c)](https://github.com/ai-turn/security-news/commits/main)
+[![오늘 13건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-13%EA%B1%B4-60646c)](news/2026-12-15.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-60646c)](news/2026-12-15.md) [![누적 327건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-327%EA%B1%B4-60646c)](news/) [![갱신 12-15 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--15%2008%3A30%20KST-60646c)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -18,7 +18,7 @@
 KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜별로 정리합니다. 실제 공격에 쓰이는 취약점과 위험도가 높은 취약점은 아침마다 메일로 보냅니다.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/security-news/#mail"><img src="assets/mail-2026-12-15.png" width="600" alt="12월 15일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
+<p align="center"><a href="https://ai-turn.github.io/corvo/#mail"><img src="assets/mail-2026-12-15.png" width="600" alt="12월 15일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
 <em>12월 15일 취약점으로 만든 메일 미리보기</em></p>
 <!-- mail:end -->
 

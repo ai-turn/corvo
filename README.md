@@ -1,8 +1,6 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-mobile-dark.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
 <img src="assets/banner.svg" alt="코르보: 매일, 공개되는 보안 취약점을 확인합니다." width="100%">
 </picture>
@@ -10,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 25건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-25%EA%B1%B4-60646c)](news/2026-12-16.md) [![실제 악용 2건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-2%EA%B1%B4-ce2c31)](news/2026-12-16.md) [![누적 352건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-352%EA%B1%B4-60646c)](news/) [![갱신 12-16 08:31 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--16%2008%3A31%20KST-60646c)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 25건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-25%EA%B1%B4-424242)](news/2026-12-16.md) [![실제 악용 2건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-2%EA%B1%B4-a52b26)](news/2026-12-16.md) [![누적 352건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-352%EA%B1%B4-424242)](news/) [![갱신 12-16 08:31 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--16%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -31,21 +29,21 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- top:start -->
 12월 16일 새 취약점 25건 가운데 실제 악용 2건, Critical 8건을 먼저 보여 줍니다. [전체 목록 보기](news/2026-12-16.md)
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **ONLYOFFICE Workspace** · 실제 악용 확인<br>Mono를 쓰는 Linux 환경에서 인증 페이지가 ViewState 데이터의 변조 여부를 확인하지 않아 로그인하지 않은 사람도 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.<br><sub>[CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)</sub>
+- 9.8 **ONLYOFFICE Workspace** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>Mono를 쓰는 Linux 환경에서 인증 페이지가 ViewState 데이터의 변조 여부를 확인하지 않아 로그인하지 않은 사람도 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.<br><sub>[CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **Broadcom VMware vCenter Server** · 실제 악용 확인<br>VMware Directory Service가 네트워크에서 접근하는 사용자의 인증을 제대로 확인하지 않아 관리자 계정 생성과 중요한 로그인 정보 접근이 가능해집니다.<br><sub>[CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)</sub>
+- 9.8 **Broadcom VMware vCenter Server** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>VMware Directory Service가 네트워크에서 접근하는 사용자의 인증을 제대로 확인하지 않아 관리자 계정 생성과 중요한 로그인 정보 접근이 가능해집니다.<br><sub>[CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **Siemens SENTRON 7KT PAC1261 Data Manager**<br>Linux 커널이 TCP 연결에 쓰던 메모리를 해제한 뒤 다시 참조해 서비스가 멈추거나 임의 코드가 실행될 수 있습니다.<br><sub>[CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432)</sub>
+- 9.8 **Siemens SENTRON 7KT PAC1261 Data Manager**<br>Linux 커널이 TCP 연결에 쓰던 메모리를 해제한 뒤 다시 참조해 서비스가 멈추거나 임의 코드가 실행될 수 있습니다.<br><sub>[CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432)</sub>
 
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **Schneider Electric Modicon, PacDrive…**<br>CODESYS Control이 정해진 메모리 범위 밖에 데이터를 쓰는 취약점이 있어 로그인하지 않은 사람이 원격으로 임의 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-127148](https://nvd.nist.gov/vuln/detail/CVE-2026-127148)</sub>
+- 9.3 **Schneider Electric Modicon, PacDrive…**<br>CODESYS Control이 정해진 메모리 범위 밖에 데이터를 쓰는 취약점이 있어 로그인하지 않은 사람이 원격으로 임의 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-127148](https://nvd.nist.gov/vuln/detail/CVE-2026-127148)</sub>
 
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **Siemens SICAM FCM Configurator**<br>파일 경로를 조작하면 로컬 파일을 덮어쓰고 임의 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-121879](https://nvd.nist.gov/vuln/detail/CVE-2026-121879)</sub>
+- 9.3 **Siemens SICAM FCM Configurator**<br>파일 경로를 조작하면 로컬 파일을 덮어쓰고 임의 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-121879](https://nvd.nist.gov/vuln/detail/CVE-2026-121879)</sub>
 
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **Mitsubishi Electric GX Works3**<br>로컬 사용자가 프로젝트 파일에서 제어 프로그램 정보를 직접 열면 Block Password 인증을 건너뛰고 보호된 정보를 보거나 바꾸고 지울 수 있습니다.<br><sub>[CVE-2026-128787](https://nvd.nist.gov/vuln/detail/CVE-2026-128787)</sub>
+- 9.3 **Mitsubishi Electric GX Works3**<br>로컬 사용자가 프로젝트 파일에서 제어 프로그램 정보를 직접 열면 Block Password 인증을 건너뛰고 보호된 정보를 보거나 바꾸고 지울 수 있습니다.<br><sub>[CVE-2026-128787](https://nvd.nist.gov/vuln/detail/CVE-2026-128787)</sub>
 
-- <img src="https://img.shields.io/badge/9.2-ce2c31" alt="9.2 Critical"> **Schneider Electric Google Brotli Decoder**<br>Google Brotli 압축 해제 라이브러리의 취약점을 악용하면 서비스가 멈추거나 중요한 정보가 노출되고 임의 코드가 실행될 수 있습니다.<br><sub>[CVE-2026-111497](https://nvd.nist.gov/vuln/detail/CVE-2026-111497)</sub>
+- 9.2 **Schneider Electric Google Brotli Decoder**<br>Google Brotli 압축 해제 라이브러리의 취약점을 악용하면 서비스가 멈추거나 중요한 정보가 노출되고 임의 코드가 실행될 수 있습니다.<br><sub>[CVE-2026-111497](https://nvd.nist.gov/vuln/detail/CVE-2026-111497)</sub>
 
-- <img src="https://img.shields.io/badge/9.2-ce2c31" alt="9.2 Critical"> **CISA Malcolm**<br>CISA가 Malcolm의 취약점 10건을 공개했습니다. 허가되지 않은 정보를 보거나 인증 정보를 얻고 서비스를 멈출 수 있는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-140311](https://nvd.nist.gov/vuln/detail/CVE-2026-140311)</sub>
+- 9.2 **CISA Malcolm**<br>CISA가 Malcolm의 취약점 10건을 공개했습니다. 허가되지 않은 정보를 보거나 인증 정보를 얻고 서비스를 멈출 수 있는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-140311](https://nvd.nist.gov/vuln/detail/CVE-2026-140311)</sub>
 <!-- top:end -->
 
 ## 날짜별 목록

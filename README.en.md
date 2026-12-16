@@ -1,8 +1,6 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-mobile-dark-en.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-en.svg">
 <source media="(max-width: 600px)" srcset="assets/banner-mobile-en.svg">
 <img src="assets/banner-en.svg" alt="Corvo: Check newly disclosed security vulnerabilities, every day." width="100%">
 </picture>
@@ -10,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 25](https://img.shields.io/badge/Today-25-60646c)](news/2026-12-16.en.md) [![Exploited 2](https://img.shields.io/badge/Exploited-2-ce2c31)](news/2026-12-16.en.md) [![Total 190](https://img.shields.io/badge/Total-190-60646c)](news/) [![Updated 12-16 08:31 KST](https://img.shields.io/badge/Updated-12--16%2008%3A31%20KST-60646c)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 25](https://img.shields.io/badge/Today-25-424242)](news/2026-12-16.en.md) [![Exploited 2](https://img.shields.io/badge/Exploited-2-a52b26)](news/2026-12-16.en.md) [![Total 190](https://img.shields.io/badge/Total-190-424242)](news/) [![Updated 12-16 08:31 KST](https://img.shields.io/badge/Updated-12--16%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -31,21 +29,21 @@ Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score
 <!-- top:start -->
 Of the 25 new vulnerabilities on Dec 16, these come first: 2 actively exploited and 8 Critical. [See full list](news/2026-12-16.en.md)
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **ONLYOFFICE Workspace** · Actively exploited<br>On Linux deployments running Mono, the login page does not check whether ViewState data has been altered, allowing anyone to run commands with the service account's privileges.<br><sub>[CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)</sub>
+- 9.8 **ONLYOFFICE Workspace** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>On Linux deployments running Mono, the login page does not check whether ViewState data has been altered, allowing anyone to run commands with the service account's privileges.<br><sub>[CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **Broadcom VMware vCenter Server** · Actively exploited<br>Anyone with network access to VMware Directory Service can bypass login and potentially create an administrator account or access sensitive sign-on information.<br><sub>[CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)</sub>
+- 9.8 **Broadcom VMware vCenter Server** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>Anyone with network access to VMware Directory Service can bypass login and potentially create an administrator account or access sensitive sign-on information.<br><sub>[CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)</sub>
 
-- <img src="https://img.shields.io/badge/9.8-ce2c31" alt="9.8 Critical"> **Siemens SENTRON 7KT PAC1261 Data Manager**<br>The Linux kernel can reuse freed memory while handling TCP connections, potentially stopping the service or allowing code execution.<br><sub>[CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432)</sub>
+- 9.8 **Siemens SENTRON 7KT PAC1261 Data Manager**<br>The Linux kernel can reuse freed memory while handling TCP connections, potentially stopping the service or allowing code execution.<br><sub>[CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432)</sub>
 
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **Schneider Electric Modicon, PacDrive…**<br>A flaw in CODESYS Control writes beyond the intended memory range and may let someone run code remotely without logging in.<br><sub>[CVE-2026-127148](https://nvd.nist.gov/vuln/detail/CVE-2026-127148)</sub>
+- 9.3 **Schneider Electric Modicon, PacDrive…**<br>A flaw in CODESYS Control writes beyond the intended memory range and may let someone run code remotely without logging in.<br><sub>[CVE-2026-127148](https://nvd.nist.gov/vuln/detail/CVE-2026-127148)</sub>
 
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **Siemens SICAM FCM Configurator**<br>An attacker can manipulate file paths to overwrite local files and potentially run code.<br><sub>[CVE-2026-121879](https://nvd.nist.gov/vuln/detail/CVE-2026-121879)</sub>
+- 9.3 **Siemens SICAM FCM Configurator**<br>An attacker can manipulate file paths to overwrite local files and potentially run code.<br><sub>[CVE-2026-121879](https://nvd.nist.gov/vuln/detail/CVE-2026-121879)</sub>
 
-- <img src="https://img.shields.io/badge/9.3-ce2c31" alt="9.3 Critical"> **Mitsubishi Electric GX Works3**<br>A local user can open control program data directly from project files, bypassing Block Password authentication to view, change, or delete protected information.<br><sub>[CVE-2026-128787](https://nvd.nist.gov/vuln/detail/CVE-2026-128787)</sub>
+- 9.3 **Mitsubishi Electric GX Works3**<br>A local user can open control program data directly from project files, bypassing Block Password authentication to view, change, or delete protected information.<br><sub>[CVE-2026-128787](https://nvd.nist.gov/vuln/detail/CVE-2026-128787)</sub>
 
-- <img src="https://img.shields.io/badge/9.2-ce2c31" alt="9.2 Critical"> **Schneider Electric Google Brotli Decoder**<br>A flaw in the Google Brotli decompression library can allow attackers to stop a service, expose sensitive information, or potentially run code.<br><sub>[CVE-2026-111497](https://nvd.nist.gov/vuln/detail/CVE-2026-111497)</sub>
+- 9.2 **Schneider Electric Google Brotli Decoder**<br>A flaw in the Google Brotli decompression library can allow attackers to stop a service, expose sensitive information, or potentially run code.<br><sub>[CVE-2026-111497](https://nvd.nist.gov/vuln/detail/CVE-2026-111497)</sub>
 
-- <img src="https://img.shields.io/badge/9.2-ce2c31" alt="9.2 Critical"> **CISA Malcolm**<br>CISA disclosed 10 flaws in Malcolm. They include flaws that can expose restricted information and credentials or stop the service.<br><sub>[CVE-2026-140311](https://nvd.nist.gov/vuln/detail/CVE-2026-140311)</sub>
+- 9.2 **CISA Malcolm**<br>CISA disclosed 10 flaws in Malcolm. They include flaws that can expose restricted information and credentials or stop the service.<br><sub>[CVE-2026-140311](https://nvd.nist.gov/vuln/detail/CVE-2026-140311)</sub>
 <!-- top:end -->
 
 ## Daily lists

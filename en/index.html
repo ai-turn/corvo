@@ -26,8 +26,8 @@
 <meta name="twitter:description" content="Check newly disclosed security vulnerabilities, every day. New vulnerabilities from KISA, CISA, GitHub Advisory and JVN in one place, actively exploited ones first.">
 <meta name="twitter:image" content="https://ai-turn.github.io/corvo/assets/banner-en.png?v=51639e97">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "코르보", "alternateName": "Corvo", "url": "https://ai-turn.github.io/corvo/", "inLanguage": "en"}</script>
-<link rel="icon" href="../assets/favicon.ico?v=fa444c95" sizes="32x32">
-<link rel="icon" href="../assets/favicon.svg?v=9f5bc4ff" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico?v=e211a313" sizes="16x16 32x32">
+<link rel="icon" href="../assets/favicon.svg?v=6707b6de" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=0e952500">
 <link rel="manifest" href="../assets/site.webmanifest?v=834b21e2">
 <link rel="preload" href="../assets/fonts/pretendard-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -106,9 +106,11 @@ nav .lang > :last-child::before { content: ""; position: absolute; left: 3px; to
   border-left: 1px solid #484848; }
 nav .lang a:hover { text-decoration: underline; }
 nav .lang [aria-current] { color: #f2f2f2; font-weight: 800; }
-nav .gh { display: flex; padding: 2px 0; color: var(--color-text); }
+/* Give the 24px mark a 44px hit area without taking extra space in the row. */
+nav .gh { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  margin-inline: -10px; color: var(--color-text); }
 nav .gh:hover { color: #fff; }
-nav .gh svg { width: 21px; height: 21px; }
+nav .gh svg { width: 24px; height: 24px; }
 
 .masthead { padding-top: 71px; text-align: center; scroll-margin-top: 81px; }
 .eyebrow { margin: 0 0 20px; color: var(--color-text-secondary);
@@ -335,7 +337,6 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
   nav .brand { font-size: 1.5rem; gap: 8px; }
   nav .brand img { width: 24px; height: 24px; }
   .nav-end { gap: 12px; }
-  nav .gh svg { width: 19px; height: 19px; }
   .masthead { padding-top: 48px; scroll-margin-top: 64px; }
   .eyebrow { font-size: .6875rem; margin-bottom: 18px; }
   h1 { font-size: clamp(1.52rem, 7.9vw, 2.5rem); line-height: 1.26; }

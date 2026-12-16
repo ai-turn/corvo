@@ -32,8 +32,7 @@
 <link rel="manifest" href="assets/site.webmanifest?v=834b21e2">
 <link rel="preload" href="assets/fonts/pretendard-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/earth.webp?v=c7d29fef" as="image">
-<script type="module" src="assets/globe.js?v=9101fedf"></script>
+<script type="module" src="assets/globe.js?v=e328b09a"></script>
 <style>
 /* the brand's two faces, served from this repo (no font requests to anyone else), subset with pyftsubset:
    Pretendard Variable 1.3.9 as Latin (40 KB) and as the 2,350 Hangul syllables of KS X 1001 with the jamo (410 KB,
@@ -139,8 +138,11 @@ button:disabled { background: var(--color-bg-muted); color: var(--color-text-sec
 .globe { position: relative; height: 240px; isolation: isolate; overflow: hidden; }
 .globe::before { content: ""; position: absolute; inset: 0; background:
   radial-gradient(ellipse 61% 93% at 50% 103%, #151515 78%, #888 79%, #383838 80%, #080808 99%); }
-.globe.ready::before { display: none; }
-.globe canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.globe img { position: absolute; left: 50%; top: calc(50px - max(25.694px, 3.4722vw));
+  width: max(100%, 740px); height: auto; transform: translateX(-50%); }
+.globe canvas { position: absolute; inset: 0; display: block; visibility: hidden; width: 100%; height: 100%; }
+.globe.ready canvas { visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .globe.ready canvas { visibility: hidden; } }
 .globe::after { content: ""; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(transparent 38%, var(--color-bg) 100%); }
 
@@ -347,6 +349,7 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
   .signup button { height: 39px; padding-inline: 13px; }
   .signup button span { margin-left: 7px; }
   .globe { height: 155px; }
+  .globe img { top: 0; width: 680px; }
   #today { padding-top: 14px; }
   #today h2, section > h2, #mail h2 { font-size: 1.5rem; }
   .today-head { gap: 10px; margin-bottom: 19px; }
@@ -392,7 +395,13 @@ footer a:focus-visible { outline-color: var(--color-on-solid); }
 </form>
 </div>
 </header>
-<div class="globe" aria-hidden="true" data-texture="assets/earth.webp?v=c7d29fef"><canvas></canvas></div>
+<div class="globe" aria-hidden="true" data-map="assets/earth-maps.webp?v=f14036fc" data-mobile-map="assets/earth-maps-mobile.webp?v=10d6c051">
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/earth-mobile.webp?v=d5e8c683">
+    <img src="assets/earth-horizon.webp?v=b7fdf79f" alt="" fetchpriority="low" decoding="async">
+  </picture>
+  <canvas></canvas>
+</div>
 <main>
 <section id="today" class="wrap">
 <div class="today-head"><h2><a href="https://github.com/ai-turn/corvo/blob/main/news/2026-12-16.md">12월 16일 취약점 목록</a></h2><p class="m"><span>새 취약점 <b>25</b></span><span>실제 악용 <b class="danger">2</b></span><span>Critical <b>8</b></span><span>High <b>13</b></span></p></div>

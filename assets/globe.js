@@ -1,7 +1,6 @@
 const globe = document.querySelector(".globe");
 const canvas = globe.querySelector("canvas");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-const mouse = matchMedia("(any-hover: hover)");
 const mobile = matchMedia("(max-width: 680px)");
 
 const turn = 90000;
@@ -161,10 +160,10 @@ function createRenderer(gl, image) {
 
 let renderer = null, tried = false, idle = false, visible = false, needsFit = true;
 let elapsed = 0, last = 0, nextFrame = 0, raf = 0, speed = 1, load = 0;
-let pointer = null, touch = null, hover = false, held = false;
+let touch = null, held = false;
 
 const active = () => visible && !document.hidden && !reduced.matches;
-const moving = () => renderer && active() && (!(held || hover) || speed > 0);
+const moving = () => renderer && active() && (!held || speed > 0);
 
 function fit() {
   const { width, height } = globe.getBoundingClientRect();
@@ -212,7 +211,7 @@ function tick(now) {
     last = now;
     // Follow vsync on 60 Hz screens and skip surplus refreshes on faster ones.
     nextFrame = Math.max(now - frameInterval, nextFrame || now) + frameInterval;
-    speed = Math.min(1, Math.max(0, speed + (hover || held ? -dt : dt) / ease));
+    speed = Math.min(1, Math.max(0, speed + (held ? -dt : dt) / ease));
     elapsed = (elapsed + dt * speed * speed * (3 - 2 * speed)) % turn;
     renderer.draw(elapsed);
   }
@@ -242,11 +241,6 @@ function onSphere(x, y) {
     && Math.hypot(x - rect.left - rect.width / 2, y - rect.top - radius - horizon) <= radius;
 }
 
-function updateHover() {
-  hover = !!pointer && mouse.matches && onSphere(...pointer);
-  run();
-}
-
 globe.addEventListener("pointerdown", e => {
   if (e.pointerType === "touch" && e.isPrimary && onSphere(e.clientX, e.clientY)) {
     touch = { id: e.pointerId, x: e.clientX, y: e.clientY };
@@ -264,17 +258,6 @@ window.addEventListener("pointerup", e => {
     run();
   }
 });
-window.addEventListener("pointermove", e => {
-  if (e.pointerType === "touch") return;
-  pointer = [e.clientX, e.clientY];
-  updateHover();
-}, { passive: true });
-window.addEventListener("scroll", updateHover, { passive: true });
-document.documentElement.addEventListener("pointerleave", () => {
-  pointer = null;
-  updateHover();
-});
-mouse.addEventListener("change", updateHover);
 window.addEventListener("load", run);
 document.addEventListener("visibilitychange", run);
 reduced.addEventListener("change", run);
@@ -292,7 +275,7 @@ canvas.addEventListener("webglcontextrestored", () => {
 });
 new ResizeObserver(() => {
   needsFit = true;
-  updateHover();
+  run();
 }).observe(globe);
 new IntersectionObserver(([entry]) => {
   visible = entry.isIntersecting;

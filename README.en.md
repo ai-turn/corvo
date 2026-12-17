@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 44](https://img.shields.io/badge/Today-44-424242)](news/2026-12-17.en.md) [![Exploited 22](https://img.shields.io/badge/Exploited-22-a52b26)](news/2026-12-17.en.md) [![Total 234](https://img.shields.io/badge/Total-234-424242)](news/) [![Updated 12-17 08:33 KST](https://img.shields.io/badge/Updated-12--17%2008%3A33%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 20](https://img.shields.io/badge/Today-20-424242)](news/2026-12-18.en.md) [![Exploited 3](https://img.shields.io/badge/Exploited-3-a52b26)](news/2026-12-18.en.md) [![Total 254](https://img.shields.io/badge/Total-254-424242)](news/) [![Updated 12-18 08:32 KST](https://img.shields.io/badge/Updated-12--18%2008%3A32%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,70 +16,44 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-17.png" width="600" alt="The top of a Korean email preview using Dec 17 vulnerabilities"></a><br>
-<em>Email preview using Dec 17 vulnerabilities. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-18.png" width="600" alt="The top of a Korean email preview using Dec 18 vulnerabilities"></a><br>
+<em>Email preview using Dec 18 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 17
+## Vulnerabilities for Dec 18
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 44 new vulnerabilities on Dec 17, these come first: 18 actively exploited, 15 Critical, 6 High and 1 with no score. [See full list](news/2026-12-17.en.md)
+Of the 20 new vulnerabilities on Dec 18, these come first: 3 actively exploited, 7 Critical and 5 with no score. [See full list](news/2026-12-18.en.md)
 
-- 10.0 **SAP NetWeaver AS ABAP and ABAP Platform** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>With certain configurations, faulty signature checks let someone bypass login and impersonate users, including administrators.<br><sub>[CVE-2026-120017](https://nvd.nist.gov/vuln/detail/CVE-2026-120017)</sub>
+- 9.5 **Ping Identity PingAM** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>In default self-hosted deployments with self-service registration enabled in the top-level realm, someone can register a reserved username and gain temporary elevated access.<br><sub>[CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146)</sub>
 
-- 10.0 **ADOdb** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>When an application connects to PostgreSQL and passes user input to pg\_insert\_id(), an attacker can run arbitrary SQL statements.<br><sub>[CVE-2025-46337](https://nvd.nist.gov/vuln/detail/CVE-2025-46337)</sub>
+- 9.2 **Barracuda Networks Email Security…** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>Anyone who can reach the web interface can run operating system commands without logging in and gain root access.<br><sub>[CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754)</sub>
 
-- 10.0 **Cisco Secure Firewall Adaptive Security…** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A memory overflow can let a remote attacker run arbitrary code on the device without logging in.<br><sub>[CVE-2026-131524](https://nvd.nist.gov/vuln/detail/CVE-2026-131524)</sub>
+- 5.3 **Drupal Core** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>JSON:API does not adequately check access to some data, so people can read restricted information without logging in.<br><sub>[CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269)</sub>
 
-- 9.8 **Zyxel Multiple Firewalls** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>The firewall's CGI program lacks proper access controls, allowing a remote attacker to bypass web login and gain administrator access.<br><sub>[CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342)</sub>
+- 10.0 **Cisco**<br>Cisco fixed two flaws in Secure Firewall ASA and Secure Firewall FTD. One writes data past the end of a memory buffer.<br><sub>[CVE-2026-131524](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) · Fixed in: ASA 9.16.4.103, 9.18.4.94, 9.20.4.49 [and 10 more](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331)</sub>
 
-- 9.8 **Fortinet FortiWeb** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A remote attacker can manipulate paths in the management interface to bypass login and execute requests as an administrator.<br><sub>[CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383)</sub>
+- 9.8 **Apache**<br>Apache fixed multiple flaws in Tomcat. One allows authentication to be bypassed.<br><sub>[CVE-2026-133325](https://nvd.nist.gov/vuln/detail/CVE-2026-133325)</sub>
 
-- 9.5 **Veeam Service Provider Console** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>An attacker can impersonate a managed agent and obtain its credentials without logging in.<br><sub>[CVE-2026-58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073)</sub>
+- 9.4 **Tozed Kangwei ZLT X300 / X300A 5G CPE…**<br>A rogue LTE base station can impersonate the carrier's configuration server and inject commands for the router to run.<br><sub>[CVE-2026-147761](https://nvd.nist.gov/vuln/detail/CVE-2026-147761)</sub>
 
-- 9.1 **Vercel Next.js** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>When an application relies on Next.js middleware for access checks, an attacker can bypass them and reach protected resources.<br><sub>[CVE-2025-29927](https://nvd.nist.gov/vuln/detail/CVE-2025-29927)</sub>
+- 9.3 **Crebri Technologies ERP**<br>Anyone can access another user's password reset token without logging in and use it to take over the account.<br><sub>[CVE-2026-147536](https://nvd.nist.gov/vuln/detail/CVE-2026-147536)</sub>
 
-- 9.1 **Claris FileMaker Server** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A request with an extended privilege header can access the XML Web Publishing interface even when Custom Web Publishing with XML is disabled.<br><sub>[CVE-2026-86934](https://nvd.nist.gov/vuln/detail/CVE-2026-86934)</sub>
+- 9.3 **LPD-MAX LPD-503**<br>Unprotected web interfaces let anyone view and change the device's network and Modbus settings without logging in.<br><sub>[CVE-2026-123793](https://nvd.nist.gov/vuln/detail/CVE-2026-123793)</sub>
 
-- 8.6 **F5 BIG-IP** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A logged-in user with at least the Manager role can use iControl REST to create configuration objects that run arbitrary commands.<br><sub>[CVE-2026-41225](https://nvd.nist.gov/vuln/detail/CVE-2026-41225)</sub>
+- No score **Inductive Automation Ignition**<br>Some database operations do not enforce client permissions, allowing a logged-in Vision user to change records without authorization.<br><sub>[CVE-2026-146833](https://nvd.nist.gov/vuln/detail/CVE-2026-146833) · Fixed in: 8.3.11</sub>
 
-- 8.4 **Apple Multiple Products** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A malicious app can exploit memory corruption in IOSurfaceAccelerator to run arbitrary code with kernel privileges.<br><sub>[CVE-2022-26771](https://nvd.nist.gov/vuln/detail/CVE-2022-26771)</sub>
+- No score **DPS Telecom NetGuardian832-G5**<br>DPS Telecom disclosed 12 flaws in NetGuardian832-G5. These include flaws that can allow an attacker to take full control of the device.<br><sub>[CVE-2026-134590](https://nvd.nist.gov/vuln/detail/CVE-2026-134590)</sub>
 
-- 8.3 **Google Chromium** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>An attacker who has compromised the GPU process can use specific interface gestures to exploit a memory write flaw and escape the sandbox.<br><sub>[CVE-2024-3157](https://nvd.nist.gov/vuln/detail/CVE-2024-3157)</sub>
+- No score **Tenda Technology Co. HG15**<br>Tenda disclosed two flaws in HG15. An attacker can use built-in administrator credentials to gain full access to the device.<br><sub>[CVE-2026-134905](https://nvd.nist.gov/vuln/detail/CVE-2026-134905)</sub>
 
-- 8.1 **Apache HTTP Server** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>Depending on the server's rewrite rules and configuration, an attacker can run scripts not directly reachable by URL or read CGI script source code.<br><sub>[CVE-2024-38474](https://nvd.nist.gov/vuln/detail/CVE-2024-38474)</sub>
+- No score **Tycon Systems TPDIN-SC48-20**<br>Tycon Systems disclosed five flaws in TPDIN-SC48-20. One lets people control relays and read stored credentials without logging in.<br><sub>[CVE-2026-149932](https://nvd.nist.gov/vuln/detail/CVE-2026-149932)</sub>
 
-- 7.6 **Grafana** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>An attacker can redirect users to a malicious plugin that runs JavaScript in their browsers, and can also read server resources without permission if Grafana Image Renderer is installed.<br><sub>[CVE-2025-4123](https://nvd.nist.gov/vuln/detail/CVE-2025-4123)</sub>
-
-- 7.5 **Microsoft Windows** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A crafted HTTP request makes HTTP.sys read outside the intended memory range and disclose sensitive data.<br><sub>[CVE-2026-145705](https://nvd.nist.gov/vuln/detail/CVE-2026-145705)</sub>
-
-- 6.9 **Liferay Portal and DXP** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>JavaScript injected into a blog entry's cover image caption can run in a user's browser.<br><sub>[CVE-2025-4576](https://nvd.nist.gov/vuln/detail/CVE-2025-4576)</sub>
-
-- 6.5 **Adobe Experience Manager** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A low-privileged user can manipulate server requests to bypass security controls and read information without permission.<br><sub>[CVE-2025-54249](https://nvd.nist.gov/vuln/detail/CVE-2025-54249)</sub>
-
-- 5.3 **Argo Project Argo CD** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>Anyone can access /api/v1/settings without logging in and see the passwordPattern setting.<br><sub>[CVE-2024-37152](https://nvd.nist.gov/vuln/detail/CVE-2024-37152)</sub>
-
-- 5.3 **Apache Tomcat** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A crafted HTTP trailer header can make Tomcat treat one request as several, allowing request smuggling when it runs behind a reverse proxy.<br><sub>[CVE-2023-45648](https://nvd.nist.gov/vuln/detail/CVE-2023-45648)</sub>
-
-- 10.0 **JP1/IT Desktop Management 2**<br>Ten flaws were found in JP1/IT Desktop Management 2. Their types and effects are not public.<br><sub>[CVE-2026-129558](https://nvd.nist.gov/vuln/detail/CVE-2026-129558)</sub>
-
-- 9.8 **Oracle**<br>The server has an access control flaw, but details are not public.<br><sub>[CVE-2026-127507](https://nvd.nist.gov/vuln/detail/CVE-2026-127507)</sub>
-
-- 9.8 **Hitachi Disk Array Systems**<br>Security information for Hitachi Disk Array Systems lists at least ten flaws. These include flaws that allow remote code execution.<br><sub>[CVE-2026-100202](https://nvd.nist.gov/vuln/detail/CVE-2026-100202)</sub>
-
-- 9.8 **JP1/File Transmission Server/FTP**<br>JP1/File Transmission Server/FTP has a flaw, but its type and effects are not public.<br><sub>[CVE-2026-110388](https://nvd.nist.gov/vuln/detail/CVE-2026-110388)</sub>
-
-- 9.8 **JP1/Integrated Management**<br>Three flaws were found in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager, and JP1/Integrated Management. Their types and effects are not public.<br><sub>[CVE-2026-107438](https://nvd.nist.gov/vuln/detail/CVE-2026-107438)</sub>
-
-- 9.8 **JP1/SNMP System Observer**<br>The type and effects of a flaw found in JP1/SNMP System Observer are not public.<br><sub>[CVE-2026-110389](https://nvd.nist.gov/vuln/detail/CVE-2026-110389)</sub>
-
-- 9.3 **monailabel**<br>With default settings, anyone who can reach the server can manipulate image or label paths to write files wherever the server has permission.<br><sub>[CVE-2026-133968](https://nvd.nist.gov/vuln/detail/CVE-2026-133968) · Fixed in: 0.8.6</sub>
-
-- No score **IIS NET 취약점 보안점검 권고**<br>KISA advised checking IIS NET for vulnerabilities.<br><sub>No CVE</sub>
+- No score **Netis Systems MW5360**<br>A hidden function in the web interface lets people gain administrative control or run commands without logging in.<br><sub>[CVE-2026-144285](https://nvd.nist.gov/vuln/detail/CVE-2026-144285)</sub>
 <!-- top:end -->
 
 ## Daily lists
@@ -87,6 +61,7 @@ Of the 44 new vulnerabilities on Dec 17, these come first: 18 actively exploited
 <!-- news:start -->
 ### December 2026
 
+- [Dec 18](news/2026-12-18.en.md): Ping Identity PingAM and 19 more, including 7 Critical and 7 High
 - [Dec 17](news/2026-12-17.en.md): SAP NetWeaver AS ABAP and ABAP Platform and 43 more, including 19 Critical and 17 High
 - [Dec 16](news/2026-12-16.en.md): ONLYOFFICE Workspace and 24 more, including 8 Critical and 13 High
 - [Dec 15](news/2026-12-15.en.md): SolarWinds and 12 more, including 4 Critical and 5 High
@@ -114,10 +89,10 @@ All daily lists are in the [news folder](news/).
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
 <tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>2</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>22</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>3</td></tr>
-<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>17</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>3</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>11</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>2</td></tr>
+<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>2</td></tr>
 </table>
 <!-- sources:end -->
 

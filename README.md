@@ -8,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 19건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-19%EA%B1%B4-424242)](news/2026-12-19.md) [![실제 악용 10건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-10%EA%B1%B4-a52b26)](news/2026-12-19.md) [![누적 435건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-435%EA%B1%B4-424242)](news/) [![갱신 12-19 08:31 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--19%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2026-12-20.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2026-12-20.md) [![누적 435건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-435%EA%B1%B4-424242)](news/) [![갱신 12-20 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--20%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,29 +21,13 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- mail:end -->
 
 <!-- title:start -->
-## 12월 19일 취약점 목록
+## 12월 20일 취약점 목록
 <!-- title:end -->
 
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
 
 <!-- top:start -->
-12월 19일 새 취약점 19건 가운데 실제 악용 3건, Critical 5건, High 1건, 점수가 없는 2건을 먼저 보여 줍니다. [전체 목록 보기](news/2026-12-19.md)
-
-- 9.9 **Mitel MiCollab and MiVoice** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>로그인한 공격자가 조작한 파일을 올리면 MiCollab Client Service가 이를 충분히 검사하지 않아 웹 서버 권한으로 임의 코드가 실행됩니다.<br><sub>[CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868)</sub>
-
-- 9.0 **Mitel MiCollab** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>입력값을 충분히 검사하지 않아 로그인하지 않은 공격자의 임의 명령이 시스템에서 실행됩니다.<br><sub>[CVE-2026-146888](https://nvd.nist.gov/vuln/detail/CVE-2026-146888)</sub>
-
-- 8.8 **Acronis Backup** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>시스템 로그를 수집할 때 권한을 제대로 확인하지 않아 로컬 사용자가 더 높은 권한을 얻을 수 있습니다.<br><sub>[CVE-2026-152070](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)</sub>
-
-- 10.0 **Trellix**<br>Trellix가 HX Console의 취약점 3건을 고쳤습니다. 인증을 우회할 수 있는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) · 수정 버전: HX Primary 10.0.1, 10.0.2, 10.0.4 [외 7개](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332)</sub>
-
-- 9.8 **Node.js**<br>이미 해제한 메모리를 다시 사용하는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>[CVE-2026-143945](https://nvd.nist.gov/vuln/detail/CVE-2026-143945) · 수정 버전: 26.15.1</sub>
-
-- 9.3 **PHP**<br>The PHP Group이 PHP의 취약점 6건을 고쳤습니다. 운영체제 명령을 삽입할 수 있는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-151070](https://nvd.nist.gov/vuln/detail/CVE-2026-151070) · 수정 버전: 8.2.37, 8.3.38, 8.4.29 [외 2개](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73334)</sub>
-
-- 점수 없음 **SonicWall**<br>다른 경로로 접근해 인증을 우회할 수 있는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>[CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) · 수정 버전: 12.4.3-04052 platform-hotfix</sub>
-
-- 점수 없음 **지란지교시큐리티**<br>MobileKeeper가 입력값을 충분히 검사하지 않는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>CVE 없음 · 수정 버전: MobileKeeper 4.0 Secure Patch 1.0, MobileKeeper 4.1 Secure Patch 1.0, MobileKeeper 5.0 Secure Patch 1.0</sub>
+오늘은 새로 공개된 취약점이 없습니다. 최근 목록은 [12월 19일](news/2026-12-19.md) 자를 보세요.
 <!-- top:end -->
 
 ## 날짜별 목록
@@ -51,6 +35,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- news:start -->
 ### 2026년 12월
 
+- [12월 20일](news/2026-12-20.md): 발견된 취약점 없음
 - [12월 19일](news/2026-12-19.md): Mitel MiCollab and MiVoice 등 19건, 그중 Critical 5건과 High 11건
 - [12월 18일](news/2026-12-18.md): Ping Identity PingAM 등 20건, 그중 Critical 7건과 High 7건
 - [12월 17일](news/2026-12-17.md): SAP NetWeaver AS ABAP and ABAP Platform 등 44건, 그중 Critical 19건과 High 17건
@@ -82,10 +67,10 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- sources:start -->
 <table>
 <tr><th nowrap>출처</th><th nowrap>지역</th><th>수집 범위</th><th nowrap>오늘</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>5건</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>10건</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>0건</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>0건</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA 보안 권고</b></a></td><td nowrap>미국</td><td>산업제어시스템, 의료기기 포함</td><td align="center" nowrap>0건</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>4건</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>0건</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>일본</td><td>일본 제품 중심</td><td align="center" nowrap>0건</td></tr>
 </table>
 <!-- sources:end -->

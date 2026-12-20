@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2026-12-20.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-20.en.md) [![Total 273](https://img.shields.io/badge/Total-273-424242)](news/) [![Updated 12-20 08:30 KST](https://img.shields.io/badge/Updated-12--20%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2026-12-21.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-21.en.md) [![Total 273](https://img.shields.io/badge/Total-273-424242)](news/) [![Updated 12-21 08:30 KST](https://img.shields.io/badge/Updated-12--21%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,7 +21,7 @@ New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date 
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 20
+## Vulnerabilities for Dec 21
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
@@ -35,6 +35,7 @@ No new vulnerabilities were published today. See the list for [Dec 19](news/2026
 <!-- news:start -->
 ### December 2026
 
+- [Dec 21](news/2026-12-21.en.md): No vulnerabilities found
 - [Dec 20](news/2026-12-20.en.md): No vulnerabilities found
 - [Dec 19](news/2026-12-19.en.md): Mitel MiCollab and MiVoice and 18 more, including 5 Critical and 11 High
 - [Dec 18](news/2026-12-18.en.md): Ping Identity PingAM and 19 more, including 7 Critical and 7 High

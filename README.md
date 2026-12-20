@@ -8,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2026-12-20.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2026-12-20.md) [![누적 435건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-435%EA%B1%B4-424242)](news/) [![갱신 12-20 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--20%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2026-12-21.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2026-12-21.md) [![누적 435건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-435%EA%B1%B4-424242)](news/) [![갱신 12-21 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--21%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,7 +21,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- mail:end -->
 
 <!-- title:start -->
-## 12월 20일 취약점 목록
+## 12월 21일 취약점 목록
 <!-- title:end -->
 
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
@@ -35,6 +35,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- news:start -->
 ### 2026년 12월
 
+- [12월 21일](news/2026-12-21.md): 발견된 취약점 없음
 - [12월 20일](news/2026-12-20.md): 발견된 취약점 없음
 - [12월 19일](news/2026-12-19.md): Mitel MiCollab and MiVoice 등 19건, 그중 Critical 5건과 High 11건
 - [12월 18일](news/2026-12-18.md): Ping Identity PingAM 등 20건, 그중 Critical 7건과 High 7건

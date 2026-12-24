@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 5](https://img.shields.io/badge/Today-5-424242)](news/2026-12-24.en.md) [![Exploited 4](https://img.shields.io/badge/Exploited-4-a52b26)](news/2026-12-24.en.md) [![Total 326](https://img.shields.io/badge/Total-326-424242)](news/) [![Updated 12-24 08:30 KST](https://img.shields.io/badge/Updated-12--24%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 4](https://img.shields.io/badge/Today-4-424242)](news/2026-12-25.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-25.en.md) [![Total 330](https://img.shields.io/badge/Total-330-424242)](news/) [![Updated 12-25 08:30 KST](https://img.shields.io/badge/Updated-12--25%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,24 +16,22 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-24.png" width="600" alt="The top of a Korean email preview using Dec 24 vulnerabilities"></a><br>
-<em>Email preview using Dec 24 vulnerabilities. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-25.png" width="600" alt="The top of a Korean email preview using Dec 25 vulnerabilities"></a><br>
+<em>Email preview using Dec 25 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 24
+## Vulnerabilities for Dec 25
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 5 new vulnerabilities on Dec 24, these come first: 2 actively exploited, 2 Critical and 1 High. [See full list](news/2026-12-24.en.md)
+Of the 4 new vulnerabilities on Dec 25, these come first: 1 Critical and 1 with no score. [See full list](news/2026-12-25.en.md)
 
-- 9.3 **Six Apart Movable Type** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A crafted request to mt-wizard.cgi lets anyone run operating system commands without logging in.<br><sub>[CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)</sub>
+- 9.3 **ServiceNow**<br>ServiceNow fixed two flaws in ServiceNow AI Platform. One allows malicious scripts to be inserted into web pages.<br><sub>[CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) · Fixed in: Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a [and 11 more](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344)</sub>
 
-- 9.1 **Quantum CatDV** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>CatDV Server does not require authentication to create accounts, so anyone can create an administrator account and use it to sign in.<br><sub>[CVE-2026-156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)</sub>
-
-- 7.4 **wsgidav**<br>If a shared folder contains a directory symlink pointing outside it, a WebDAV user can read, write, or delete files outside the share according to their permissions.<br><sub>[CVE-2026-55560](https://nvd.nist.gov/vuln/detail/CVE-2026-55560) · Fixed in: 4.3.5</sub>
+- No score **연말연시·설 연휴 기간 사이버공격 대비 주의사항**<br>KISA published security guidance for businesses and the public to prepare for account theft, ransomware and fraudulent text messages during the holidays.<br><sub>No CVE</sub>
 <!-- top:end -->
 
 ## Daily lists
@@ -41,6 +39,7 @@ Of the 5 new vulnerabilities on Dec 24, these come first: 2 actively exploited, 
 <!-- news:start -->
 ### December 2026
 
+- [Dec 25](news/2026-12-25.en.md): ServiceNow and 3 more, including 1 Critical
 - [Dec 24](news/2026-12-24.en.md): Six Apart Movable Type and 4 more, including 2 Critical and 3 High
 - [Dec 23](news/2026-12-23.en.md): ServiceNow AI Platform and 38 more, including 10 Critical and 27 High
 - [Dec 22](news/2026-12-22.en.md): Ascensio System and 8 more, including 2 Critical and 5 High
@@ -74,11 +73,11 @@ All daily lists are in the [news folder](news/).
 <!-- sources:start -->
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>4</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>2</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>1</td></tr>
-<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>0</td></tr>
+<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>2</td></tr>
 </table>
 <!-- sources:end -->
 

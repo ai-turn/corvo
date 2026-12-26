@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 14](https://img.shields.io/badge/Today-14-424242)](news/2026-12-26.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-26.en.md) [![Total 344](https://img.shields.io/badge/Total-344-424242)](news/) [![Updated 12-26 08:30 KST](https://img.shields.io/badge/Updated-12--26%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2026-12-27.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-27.en.md) [![Total 344](https://img.shields.io/badge/Total-344-424242)](news/) [![Updated 12-27 08:30 KST](https://img.shields.io/badge/Updated-12--27%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,23 +21,13 @@ New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date 
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 26
+## Vulnerabilities for Dec 27
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 14 new vulnerabilities on Dec 26, these come first: 3 Critical and 2 High. [See full list](news/2026-12-26.en.md)
-
-- 9.8 **Cosminexus**<br>A flaw applies when HTTP/2 is enabled, but its specific effects have not been disclosed.<br><sub>[CVE-2026-57941](https://nvd.nist.gov/vuln/detail/CVE-2026-57941)</sub>
-
-- 9.8 **Hitachi Replication Manager**<br>Nine flaws were found in Hitachi Replication Manager.<br><sub>[CVE-2026-140450](https://nvd.nist.gov/vuln/detail/CVE-2026-140450)</sub>
-
-- 9.1 **JP1/IT Desktop Management 2 - Smart…**<br>Seven flaws were found in JP1/IT Desktop Management 2 - Smart Device Manager.<br><sub>[CVE-2026-75595](https://nvd.nist.gov/vuln/detail/CVE-2026-75595)</sub>
-
-- 7.5 **Hitachi Command Suite, Hitachi Ops…**<br>A flaw allows paths outside the intended directory, but details have not been disclosed.<br><sub>[CVE-2026-124606](https://nvd.nist.gov/vuln/detail/CVE-2026-124606)</sub>
-
-- 7.3 **COBOL2002 Developer Professional**<br>The PostgreSQL precompiler does not properly restrict where it looks for files, but details have not been disclosed.<br><sub>[CVE-2026-135764](https://nvd.nist.gov/vuln/detail/CVE-2026-135764)</sub>
+No new vulnerabilities were published today. See the list for [Dec 26](news/2026-12-26.en.md).
 <!-- top:end -->
 
 ## Daily lists
@@ -45,6 +35,7 @@ Of the 14 new vulnerabilities on Dec 26, these come first: 3 Critical and 2 High
 <!-- news:start -->
 ### December 2026
 
+- [Dec 27](news/2026-12-27.en.md): No vulnerabilities found
 - [Dec 26](news/2026-12-26.en.md): Cosminexus and 13 more, including 3 Critical and 7 High
 - [Dec 25](news/2026-12-25.en.md): ServiceNow and 3 more, including 1 Critical
 - [Dec 24](news/2026-12-24.en.md): Six Apart Movable Type and 4 more, including 2 Critical and 3 High
@@ -84,7 +75,7 @@ All daily lists are in the [news folder](news/).
 <tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>14</td></tr>
+<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
 </table>
 <!-- sources:end -->
 

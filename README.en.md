@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2026-12-27.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-27.en.md) [![Total 344](https://img.shields.io/badge/Total-344-424242)](news/) [![Updated 12-27 08:30 KST](https://img.shields.io/badge/Updated-12--27%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2026-12-28.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-28.en.md) [![Total 344](https://img.shields.io/badge/Total-344-424242)](news/) [![Updated 12-28 08:30 KST](https://img.shields.io/badge/Updated-12--28%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,7 +21,7 @@ New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date 
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 27
+## Vulnerabilities for Dec 28
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
@@ -35,6 +35,7 @@ No new vulnerabilities were published today. See the list for [Dec 26](news/2026
 <!-- news:start -->
 ### December 2026
 
+- [Dec 28](news/2026-12-28.en.md): No vulnerabilities found
 - [Dec 27](news/2026-12-27.en.md): No vulnerabilities found
 - [Dec 26](news/2026-12-26.en.md): Cosminexus and 13 more, including 3 Critical and 7 High
 - [Dec 25](news/2026-12-25.en.md): ServiceNow and 3 more, including 1 Critical

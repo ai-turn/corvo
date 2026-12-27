@@ -8,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2026-12-27.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2026-12-27.md) [![누적 506건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-506%EA%B1%B4-424242)](news/) [![갱신 12-27 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--27%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2026-12-28.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2026-12-28.md) [![누적 506건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-506%EA%B1%B4-424242)](news/) [![갱신 12-28 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--28%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,7 +21,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- mail:end -->
 
 <!-- title:start -->
-## 12월 27일 취약점 목록
+## 12월 28일 취약점 목록
 <!-- title:end -->
 
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
@@ -35,6 +35,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- news:start -->
 ### 2026년 12월
 
+- [12월 28일](news/2026-12-28.md): 발견된 취약점 없음
 - [12월 27일](news/2026-12-27.md): 발견된 취약점 없음
 - [12월 26일](news/2026-12-26.md): Cosminexus 등 14건, 그중 Critical 3건과 High 7건
 - [12월 25일](news/2026-12-25.md): ServiceNow 등 4건, 그중 Critical 1건

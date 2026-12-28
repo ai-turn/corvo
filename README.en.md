@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2026-12-28.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2026-12-28.en.md) [![Total 344](https://img.shields.io/badge/Total-344-424242)](news/) [![Updated 12-28 08:30 KST](https://img.shields.io/badge/Updated-12--28%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 11](https://img.shields.io/badge/Today-11-424242)](news/2026-12-29.en.md) [![Exploited 3](https://img.shields.io/badge/Exploited-3-a52b26)](news/2026-12-29.en.md) [![Total 355](https://img.shields.io/badge/Total-355-424242)](news/) [![Updated 12-29 08:30 KST](https://img.shields.io/badge/Updated-12--29%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,18 +16,28 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-26.png" width="600" alt="The top of a Korean email preview using Dec 26 vulnerabilities"></a><br>
-<em>Email preview using Dec 26 vulnerabilities. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-29.png" width="600" alt="The top of a Korean email preview using Dec 29 vulnerabilities"></a><br>
+<em>Email preview using Dec 29 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 28
+## Vulnerabilities for Dec 29
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-No new vulnerabilities were published today. See the list for [Dec 26](news/2026-12-26.en.md).
+Of the 11 new vulnerabilities on Dec 29, these come first: 3 actively exploited, 3 Critical and 1 High. [See full list](news/2026-12-29.en.md)
+
+- 9.8 **SonicWall SMA1000 Appliances** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>Anyone with access to the management interface can read the appliance configuration and change security settings without logging in, and may take over the operating system if SSH is reachable.<br><sub>[CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)</sub>
+
+- 9.3 **Six Apart Movable Type** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A remote user can run arbitrary Perl code without logging in.<br><sub>[CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)</sub>
+
+- 6.9 **Rocket Software Rocket Terminal Emulator** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A key function does not check login credentials, allowing an outside user to connect through the application to otherwise unreachable networks and hosts.<br><sub>[CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)</sub>
+
+- 9.8 **nu.validator:validator**<br>When the checker runs as a web service, a crafted schema in a request can read server files or run arbitrary commands in some configurations.<br><sub>[CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) · Fixed in: vnu-jar 26.12.22</sub>
+
+- 8.8 **python-arango-async**<br>Using untrusted input as a filter field name can let a user read, change, or delete every document in a database collection.<br><sub>[CVE-2026-161175](https://nvd.nist.gov/vuln/detail/CVE-2026-161175) · Fixed in: 1.2.4</sub>
 <!-- top:end -->
 
 ## Daily lists
@@ -35,6 +45,7 @@ No new vulnerabilities were published today. See the list for [Dec 26](news/2026
 <!-- news:start -->
 ### December 2026
 
+- [Dec 29](news/2026-12-29.en.md): SonicWall SMA1000 Appliances and 10 more, including 3 Critical and 6 High
 - [Dec 28](news/2026-12-28.en.md): No vulnerabilities found
 - [Dec 27](news/2026-12-27.en.md): No vulnerabilities found
 - [Dec 26](news/2026-12-26.en.md): Cosminexus and 13 more, including 3 Critical and 7 High
@@ -73,10 +84,10 @@ All daily lists are in the [news folder](news/).
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
 <tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>0</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>3</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>7</td></tr>
+<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>1</td></tr>
 </table>
 <!-- sources:end -->
 

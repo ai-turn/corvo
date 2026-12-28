@@ -8,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2026-12-28.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2026-12-28.md) [![누적 506건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-506%EA%B1%B4-424242)](news/) [![갱신 12-28 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--28%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 11건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-11%EA%B1%B4-424242)](news/2026-12-29.md) [![실제 악용 3건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-3%EA%B1%B4-a52b26)](news/2026-12-29.md) [![누적 517건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-517%EA%B1%B4-424242)](news/) [![갱신 12-29 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--29%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,18 +16,28 @@
 KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜별로 정리합니다. 실제 공격에 쓰이는 취약점과 위험도가 높은 취약점은 아침마다 메일로 보냅니다.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/#mail"><img src="assets/mail-2026-12-26.png" width="600" alt="12월 26일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
-<em>12월 26일 취약점으로 만든 메일 미리보기</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/#mail"><img src="assets/mail-2026-12-29.png" width="600" alt="12월 29일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
+<em>12월 29일 취약점으로 만든 메일 미리보기</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## 12월 28일 취약점 목록
+## 12월 29일 취약점 목록
 <!-- title:end -->
 
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
 
 <!-- top:start -->
-오늘은 새로 공개된 취약점이 없습니다. 최근 목록은 [12월 26일](news/2026-12-26.md) 자를 보세요.
+12월 29일 새 취약점 11건 가운데 실제 악용 3건, Critical 3건, High 1건을 먼저 보여 줍니다. [전체 목록 보기](news/2026-12-29.md)
+
+- 9.8 **SonicWall SMA1000 Appliances** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>관리 인터페이스에 접근할 수 있으면 로그인하지 않고 장비 설정을 읽거나 보안 설정을 바꿀 수 있으며, SSH에도 접근할 수 있으면 운영체제를 장악할 수 있습니다.<br><sub>[CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)</sub>
+
+- 9.3 **Six Apart Movable Type** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>로그인하지 않은 원격 사용자가 임의의 Perl 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)</sub>
+
+- 6.9 **Rocket Software Rocket Terminal Emulator** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>중요한 기능에서 로그인을 확인하지 않아 외부 사용자가 프로그램을 거쳐 접근이 막힌 네트워크나 호스트에 연결할 수 있습니다.<br><sub>[CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)</sub>
+
+- 9.8 **nu.validator:validator**<br>검사기가 웹 서비스로 실행될 때 요청에 조작한 스키마를 넣으면 서버 파일이 노출되며, 일부 구성에서는 임의 명령도 실행할 수 있습니다.<br><sub>[CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) · 수정 버전: vnu-jar 26.12.22</sub>
+
+- 8.8 **python-arango-async**<br>검증하지 않은 입력을 필터 필드 이름으로 사용하면 데이터베이스의 문서를 모두 읽거나 수정하고 삭제할 수 있습니다.<br><sub>[CVE-2026-161175](https://nvd.nist.gov/vuln/detail/CVE-2026-161175) · 수정 버전: 1.2.4</sub>
 <!-- top:end -->
 
 ## 날짜별 목록
@@ -35,6 +45,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- news:start -->
 ### 2026년 12월
 
+- [12월 29일](news/2026-12-29.md): SonicWall SMA1000 Appliances 등 11건, 그중 Critical 3건과 High 6건
 - [12월 28일](news/2026-12-28.md): 발견된 취약점 없음
 - [12월 27일](news/2026-12-27.md): 발견된 취약점 없음
 - [12월 26일](news/2026-12-26.md): Cosminexus 등 14건, 그중 Critical 3건과 High 7건
@@ -76,10 +87,10 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <table>
 <tr><th nowrap>출처</th><th nowrap>지역</th><th>수집 범위</th><th nowrap>오늘</th></tr>
 <tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>0건</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>0건</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>3건</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA 보안 권고</b></a></td><td nowrap>미국</td><td>산업제어시스템, 의료기기 포함</td><td align="center" nowrap>0건</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>0건</td></tr>
-<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>일본</td><td>일본 제품 중심</td><td align="center" nowrap>0건</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>7건</td></tr>
+<tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>일본</td><td>일본 제품 중심</td><td align="center" nowrap>1건</td></tr>
 </table>
 <!-- sources:end -->
 

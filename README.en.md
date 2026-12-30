@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 23](https://img.shields.io/badge/Today-23-424242)](news/2026-12-30.en.md) [![Exploited 4](https://img.shields.io/badge/Exploited-4-a52b26)](news/2026-12-30.en.md) [![Total 378](https://img.shields.io/badge/Total-378-424242)](news/) [![Updated 12-30 08:31 KST](https://img.shields.io/badge/Updated-12--30%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 28](https://img.shields.io/badge/Today-28-424242)](news/2026-12-31.en.md) [![Exploited 8](https://img.shields.io/badge/Exploited-8-a52b26)](news/2026-12-31.en.md) [![Total 406](https://img.shields.io/badge/Total-406-424242)](news/) [![Updated 12-31 08:31 KST](https://img.shields.io/badge/Updated-12--31%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,36 +16,34 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-30.png" width="600" alt="The top of a Korean email preview using Dec 30 vulnerabilities"></a><br>
-<em>Email preview using Dec 30 vulnerabilities. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-31.png" width="600" alt="The top of a Korean email preview using Dec 31 vulnerabilities"></a><br>
+<em>Email preview using Dec 31 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 30
+## Vulnerabilities for Dec 31
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 23 new vulnerabilities on Dec 30, these come first: 4 actively exploited, 4 Critical, 2 High and 3 with no score. [See full list](news/2026-12-30.en.md)
+Of the 28 new vulnerabilities on Dec 31, these come first: 4 actively exploited, 7 Critical and 1 High. [See full list](news/2026-12-31.en.md)
 
-- 9.8 **Validator Nu.Validator** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A malicious schema sent to the checker web service can run arbitrary commands as the service user without a login.<br><sub>[CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)</sub>
+- 10.0 **Trellix HX Console** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A crafted value sent to the unauthenticated PDF generation endpoint can make the server send requests and execute arbitrary commands.<br><sub>[CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)</sub>
 
-- 8.9 **pluginsGLPI GenericObject** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A user allowed to update object types can insert PHP code into a name and run it with web server privileges.<br><sub>[CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728)</sub>
+- 9.3 **PaperCut NG/MF** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>The Release Station XML-RPC function lets an unauthenticated user obtain a valid authentication token and access protected functions.<br><sub>[CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182)</sub>
 
-- 7.4 **GLPI Project / Teclib GLPI** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A crafted request can delete the file that protects the files directory, exposing logs and user sessions without a login.<br><sub>[CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175)</sub>
+- 9.2 **PaperCut MF** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A user who can place a crafted file in a sensitive location can execute arbitrary code with Application Server privileges.<br><sub>[CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619)</sub>
 
-- No score **CAREL boss Supervisors** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>Anyone who can reach the web management interface can use predictable built-in administrator credentials to read data and change settings.<br><sub>[CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)</sub>
+- 7.2 **Broadcom VMware vCenter** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A logged-in administrator with network access can use the sendmail workflow to run arbitrary commands on vCenter.<br><sub>[CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)</sub>
 
-- 9.3 **Webmin**<br>Webmin has a flaw in how it authenticates users, but details are not public.<br><sub>[CVE-2026-156569](https://nvd.nist.gov/vuln/detail/CVE-2026-156569) · Fixed in: 2.690</sub>
+- 9.9 **PgBouncer**<br>The PostgreSQL Foundation fixed eight flaws in PgBouncer. They include a flaw that can let users bypass authentication.<br><sub>[CVE-2026-145683](https://nvd.nist.gov/vuln/detail/CVE-2026-145683) · Fixed in: 1.26.2</sub>
 
-- 9.3 **MongoDB**<br>Ops Manager has a flaw in how it handles upper and lower case letters, but details are not public.<br><sub>[CVE-2026-155101](https://nvd.nist.gov/vuln/detail/CVE-2026-155101) · Fixed in: 8.0.29, 9.0.3</sub>
+- 9.3 **wwbn/avideo**<br>The command execution function wraps input in a way that lets crafted values run arbitrary commands.<br><sub>[CVE-2026-64625](https://nvd.nist.gov/vuln/detail/CVE-2026-64625) · Fixed in: 29.1.0</sub>
 
-- 9.2 **com.aayushatharva.brotli4j:brotli4j**<br>Decompressing crafted data writes outside the intended memory area and may allow arbitrary code to run.<br><sub>[GHSA-x524-jrqf-vwq6](https://github.com/advisories/GHSA-x524-jrqf-vwq6) · Fixed in: 1.24.0</sub>
+- 9.2 **debug**<br>The remote debugger does not check connection cookies for some clients, allowing anyone who can reach it to run arbitrary Ruby code without the cookie.<br><sub>[CVE-2026-162279](https://nvd.nist.gov/vuln/detail/CVE-2026-162279) · Fixed in: 1.11.2</sub>
 
-- No score **brotlic-sys**<br>Decompressing crafted Brotli data writes outside the intended memory area and may crash the program or run code.<br><sub>[GHSA-764j-84wf-2r33](https://github.com/advisories/GHSA-764j-84wf-2r33) · Fixed in: 0.2.3</sub>
-
-- No score **bun**<br>Decompressing untrusted Brotli data writes outside the intended memory area and may allow remote code execution.<br><sub>[GHSA-663w-cv8g-jj2p](https://github.com/advisories/GHSA-663w-cv8g-jj2p) · Fixed in: 1.4.4</sub>
+- 9.1 **sglang**<br>By default, the model weight transfer endpoints require no credentials, so anyone who can reach the server can read or replace the weights.<br><sub>[CVE-2026-15978](https://nvd.nist.gov/vuln/detail/CVE-2026-15978) · Fixed in: 1.0.0</sub>
 <!-- top:end -->
 
 ## Daily lists
@@ -53,6 +51,7 @@ Of the 23 new vulnerabilities on Dec 30, these come first: 4 actively exploited,
 <!-- news:start -->
 ### December 2026
 
+- [Dec 31](news/2026-12-31.en.md): Trellix HX Console and 27 more, including 10 Critical and 17 High
 - [Dec 30](news/2026-12-30.en.md): Validator Nu.Validator and 22 more, including 4 Critical and 16 High
 - [Dec 29](news/2026-12-29.en.md): SonicWall SMA1000 Appliances and 10 more, including 3 Critical and 6 High
 - [Dec 28](news/2026-12-28.en.md): No vulnerabilities found
@@ -92,10 +91,10 @@ All daily lists are in the [news folder](news/).
 <!-- sources:start -->
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>2</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>4</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>1</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>8</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>17</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>19</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
 </table>
 <!-- sources:end -->

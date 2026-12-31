@@ -8,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 28건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-28%EA%B1%B4-424242)](news/2026-12-31.md) [![실제 악용 8건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-8%EA%B1%B4-a52b26)](news/2026-12-31.md) [![누적 568건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-568%EA%B1%B4-424242)](news/) [![갱신 12-31 08:31 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-12--31%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 9건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-9%EA%B1%B4-424242)](news/2027-01-01.md) [![실제 악용 1건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-1%EA%B1%B4-a52b26)](news/2027-01-01.md) [![누적 577건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-577%EA%B1%B4-424242)](news/) [![갱신 01-01 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-01--01%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,39 +16,37 @@
 KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜별로 정리합니다. 실제 공격에 쓰이는 취약점과 위험도가 높은 취약점은 아침마다 메일로 보냅니다.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/#mail"><img src="assets/mail-2026-12-31.png" width="600" alt="12월 31일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
-<em>12월 31일 취약점으로 만든 메일 미리보기</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/#mail"><img src="assets/mail-2027-01-01.png" width="600" alt="1월 1일 취약점으로 만든 메일 미리보기의 윗부분"></a><br>
+<em>1월 1일 취약점으로 만든 메일 미리보기</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## 12월 31일 취약점 목록
+## 1월 1일 취약점 목록
 <!-- title:end -->
 
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
 
 <!-- top:start -->
-12월 31일 새 취약점 28건 가운데 실제 악용 4건, Critical 7건, High 1건을 먼저 보여 줍니다. [전체 목록 보기](news/2026-12-31.md)
+1월 1일 새 취약점 9건 가운데 실제 악용 1건, Critical 5건을 먼저 보여 줍니다. [전체 목록 보기](news/2027-01-01.md)
 
-- 10.0 **Trellix HX Console** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>인증 없이 접근할 수 있는 PDF 생성 주소에 조작한 값을 보내면 서버가 요청을 보내며 임의 명령 실행도 허용합니다.<br><sub>[CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)</sub>
+- 9.3 **Halo Service Solutions HaloPSA** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>/api/Tickets에서 인증을 거치지 않고 티켓 가져오기 기능에 접근해 데이터베이스 명령을 실행하면 관리자 비밀번호를 재설정하거나 티켓을 삭제할 수 있습니다.<br><sub>[CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)</sub>
 
-- 9.3 **PaperCut NG/MF** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>Release Station의 XML-RPC 기능은 로그인하지 않은 사용자에게도 유효한 인증 토큰을 발급하고 보호된 기능에 접근을 허용합니다.<br><sub>[CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182)</sub>
+- 9.8 **Linux**<br>Linux 재단이 Linux와 Linux Kernel의 취약점 2건을 고쳤습니다. Linux 3.10과 3.12 계열에는 수정 버전이 없습니다.<br><sub>[CVE-2026-157840](https://nvd.nist.gov/vuln/detail/CVE-2026-157840) · 수정 버전: CVE-2026-157642 6.6.166, 6.12.123, 6.18.69 [외 8개](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356)</sub>
 
-- 9.2 **PaperCut MF** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>특정 위치에 조작한 파일을 놓을 수 있는 사용자는 Application Server 권한으로 임의 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619)</sub>
+- 9.8 **Apache Perl**<br>동적으로 할당한 메모리에서 정해진 범위를 벗어나는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>[CVE-2026-151086](https://nvd.nist.gov/vuln/detail/CVE-2026-151086) · 수정 버전: 2.0.15</sub>
 
-- 7.2 **Broadcom VMware vCenter** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>관리자 권한으로 로그인하고 네트워크에 접근할 수 있는 사용자가 sendmail 기능에서 vCenter에 임의 명령을 실행할 수 있습니다.<br><sub>[CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)</sub>
+- 9.6 **UniFi OS**<br>Ubiquiti가 UniFi OS의 취약점 10건을 고쳤습니다. SQL 주입 취약점과 접근 권한을 확인하지 않는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-162355](https://nvd.nist.gov/vuln/detail/CVE-2026-162355) · 수정 버전: 6.1.13</sub>
 
-- 9.9 **PgBouncer**<br>PostgreSQL 재단이 PgBouncer의 취약점 8건을 고쳤습니다. 인증을 우회할 수 있는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-145683](https://nvd.nist.gov/vuln/detail/CVE-2026-145683) · 수정 버전: 1.26.2</sub>
-
-- 9.3 **wwbn/avideo**<br>명령 실행 함수가 입력값을 다시 감싸는 방식 때문에 조작한 값이 들어가면 임의 명령이 실행됩니다.<br><sub>[CVE-2026-64625](https://nvd.nist.gov/vuln/detail/CVE-2026-64625) · 수정 버전: 29.1.0</sub>
-
-- 9.2 **debug**<br>원격 디버거가 일부 클라이언트의 접속 쿠키를 검사하지 않아서 접속할 수 있는 사용자가 쿠키 없이 임의 Ruby 코드를 실행할 수 있습니다.<br><sub>[CVE-2026-162279](https://nvd.nist.gov/vuln/detail/CVE-2026-162279) · 수정 버전: 1.11.2</sub>
-
-- 9.1 **sglang**<br>기본 설정에서 모델 가중치 전송 주소에 인증이 필요하지 않아서 서버에 접속할 수 있는 사람에게 가중치 읽기와 변경을 허용합니다.<br><sub>[CVE-2026-15978](https://nvd.nist.gov/vuln/detail/CVE-2026-15978) · 수정 버전: 1.0.0</sub>
+- 9.4 **Langfuse**<br>공유되는 객체의 속성을 외부에서 바꿀 수 있는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>[CVE-2026-160460](https://nvd.nist.gov/vuln/detail/CVE-2026-160460) · 수정 버전: 3.227.3, 4.106.0</sub>
 <!-- top:end -->
 
 ## 날짜별 목록
 
 <!-- news:start -->
+### 2027년 1월
+
+- [1월 1일](news/2027-01-01.md): Halo Service Solutions HaloPSA 등 9건, 그중 Critical 5건과 High 4건
+
 ### 2026년 12월
 
 - [12월 31일](news/2026-12-31.md): Trellix HX Console 등 28건, 그중 Critical 10건과 High 17건
@@ -94,10 +92,10 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- sources:start -->
 <table>
 <tr><th nowrap>출처</th><th nowrap>지역</th><th>수집 범위</th><th nowrap>오늘</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>1건</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>8건</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>5건</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>1건</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA 보안 권고</b></a></td><td nowrap>미국</td><td>산업제어시스템, 의료기기 포함</td><td align="center" nowrap>0건</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>19건</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>3건</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>일본</td><td>일본 제품 중심</td><td align="center" nowrap>0건</td></tr>
 </table>
 <!-- sources:end -->

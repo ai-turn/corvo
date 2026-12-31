@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 28](https://img.shields.io/badge/Today-28-424242)](news/2026-12-31.en.md) [![Exploited 8](https://img.shields.io/badge/Exploited-8-a52b26)](news/2026-12-31.en.md) [![Total 406](https://img.shields.io/badge/Total-406-424242)](news/) [![Updated 12-31 08:31 KST](https://img.shields.io/badge/Updated-12--31%2008%3A31%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 9](https://img.shields.io/badge/Today-9-424242)](news/2027-01-01.en.md) [![Exploited 1](https://img.shields.io/badge/Exploited-1-a52b26)](news/2027-01-01.en.md) [![Total 415](https://img.shields.io/badge/Total-415-424242)](news/) [![Updated 01-01 08:30 KST](https://img.shields.io/badge/Updated-01--01%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -16,39 +16,37 @@
 New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date every day. Actively exploited and high-risk ones go out by email each morning, in Korean.
 
 <!-- mail:start -->
-<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2026-12-31.png" width="600" alt="The top of a Korean email preview using Dec 31 vulnerabilities"></a><br>
-<em>Email preview using Dec 31 vulnerabilities. Emails are in Korean.</em></p>
+<p align="center"><a href="https://ai-turn.github.io/corvo/en/#mail"><img src="assets/mail-2027-01-01.png" width="600" alt="The top of a Korean email preview using Jan 1 vulnerabilities"></a><br>
+<em>Email preview using Jan 1 vulnerabilities. Emails are in Korean.</em></p>
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Dec 31
+## Vulnerabilities for Jan 1
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 28 new vulnerabilities on Dec 31, these come first: 4 actively exploited, 7 Critical and 1 High. [See full list](news/2026-12-31.en.md)
+Of the 9 new vulnerabilities on Jan 1, these come first: 1 actively exploited and 5 Critical. [See full list](news/2027-01-01.en.md)
 
-- 10.0 **Trellix HX Console** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A crafted value sent to the unauthenticated PDF generation endpoint can make the server send requests and execute arbitrary commands.<br><sub>[CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)</sub>
+- 9.3 **Halo Service Solutions HaloPSA** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>The /api/Tickets endpoint lets someone access ticket import functions without logging in and run database commands to reset administrator passwords or delete tickets.<br><sub>[CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)</sub>
 
-- 9.3 **PaperCut NG/MF** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>The Release Station XML-RPC function lets an unauthenticated user obtain a valid authentication token and access protected functions.<br><sub>[CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182)</sub>
+- 9.8 **Linux**<br>The Linux Foundation fixed two flaws in Linux and Linux Kernel. No fixed versions are listed for the affected Linux 3.10 and 3.12 releases.<br><sub>[CVE-2026-157840](https://nvd.nist.gov/vuln/detail/CVE-2026-157840) · Fixed in: CVE-2026-157642 6.6.166, 6.12.123, 6.18.69 [and 8 more](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356)</sub>
 
-- 9.2 **PaperCut MF** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A user who can place a crafted file in a sensitive location can execute arbitrary code with Application Server privileges.<br><sub>[CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619)</sub>
+- 9.8 **Apache Perl**<br>A flaw can cause access beyond the bounds of dynamically allocated memory, but details are not public.<br><sub>[CVE-2026-151086](https://nvd.nist.gov/vuln/detail/CVE-2026-151086) · Fixed in: 2.0.15</sub>
 
-- 7.2 **Broadcom VMware vCenter** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>A logged-in administrator with network access can use the sendmail workflow to run arbitrary commands on vCenter.<br><sub>[CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)</sub>
+- 9.6 **UniFi OS**<br>Ubiquiti fixed 10 flaws in UniFi OS. They include SQL injection and missing access checks.<br><sub>[CVE-2026-162355](https://nvd.nist.gov/vuln/detail/CVE-2026-162355) · Fixed in: 6.1.13</sub>
 
-- 9.9 **PgBouncer**<br>The PostgreSQL Foundation fixed eight flaws in PgBouncer. They include a flaw that can let users bypass authentication.<br><sub>[CVE-2026-145683](https://nvd.nist.gov/vuln/detail/CVE-2026-145683) · Fixed in: 1.26.2</sub>
-
-- 9.3 **wwbn/avideo**<br>The command execution function wraps input in a way that lets crafted values run arbitrary commands.<br><sub>[CVE-2026-64625](https://nvd.nist.gov/vuln/detail/CVE-2026-64625) · Fixed in: 29.1.0</sub>
-
-- 9.2 **debug**<br>The remote debugger does not check connection cookies for some clients, allowing anyone who can reach it to run arbitrary Ruby code without the cookie.<br><sub>[CVE-2026-162279](https://nvd.nist.gov/vuln/detail/CVE-2026-162279) · Fixed in: 1.11.2</sub>
-
-- 9.1 **sglang**<br>By default, the model weight transfer endpoints require no credentials, so anyone who can reach the server can read or replace the weights.<br><sub>[CVE-2026-15978](https://nvd.nist.gov/vuln/detail/CVE-2026-15978) · Fixed in: 1.0.0</sub>
+- 9.4 **Langfuse**<br>A flaw allows changes to shared object properties, but details are not public.<br><sub>[CVE-2026-160460](https://nvd.nist.gov/vuln/detail/CVE-2026-160460) · Fixed in: 3.227.3, 4.106.0</sub>
 <!-- top:end -->
 
 ## Daily lists
 
 <!-- news:start -->
+### January 2027
+
+- [Jan 1](news/2027-01-01.en.md): Halo Service Solutions HaloPSA and 8 more, including 5 Critical and 4 High
+
 ### December 2026
 
 - [Dec 31](news/2026-12-31.en.md): Trellix HX Console and 27 more, including 10 Critical and 17 High
@@ -91,10 +89,10 @@ All daily lists are in the [news folder](news/).
 <!-- sources:start -->
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>1</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>8</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>5</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>1</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>19</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>3</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
 </table>
 <!-- sources:end -->

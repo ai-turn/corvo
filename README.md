@@ -8,7 +8,7 @@
 **[메일로 받기](https://ai-turn.github.io/corvo/#subscribe)** · [사이트](https://ai-turn.github.io/corvo/) · [날짜별 목록](#날짜별-목록) · [English](README.en.md)
 
 <!-- badges:start -->
-[![오늘 9건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-9%EA%B1%B4-424242)](news/2027-01-01.md) [![실제 악용 1건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-1%EA%B1%B4-a52b26)](news/2027-01-01.md) [![누적 577건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-577%EA%B1%B4-424242)](news/) [![갱신 01-01 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-01--01%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![오늘 0건](https://img.shields.io/badge/%EC%98%A4%EB%8A%98-0%EA%B1%B4-424242)](news/2027-01-02.md) [![실제 악용 0건](https://img.shields.io/badge/%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9-0%EA%B1%B4-424242)](news/2027-01-02.md) [![누적 577건](https://img.shields.io/badge/%EB%88%84%EC%A0%81-577%EA%B1%B4-424242)](news/) [![갱신 01-02 08:30 KST](https://img.shields.io/badge/%EA%B0%B1%EC%8B%A0-01--02%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,23 +21,13 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- mail:end -->
 
 <!-- title:start -->
-## 1월 1일 취약점 목록
+## 1월 2일 취약점 목록
 <!-- title:end -->
 
 실제 악용이 확인된 취약점(CISA KEV)이 먼저 나오고, 나머지는 CVSS 점수가 높은 순서로 나옵니다.
 
 <!-- top:start -->
-1월 1일 새 취약점 9건 가운데 실제 악용 1건, Critical 5건을 먼저 보여 줍니다. [전체 목록 보기](news/2027-01-01.md)
-
-- 9.3 **Halo Service Solutions HaloPSA** · ![(!) 실제 악용 확인](https://img.shields.io/badge/%28%21%29%20%EC%8B%A4%EC%A0%9C%20%EC%95%85%EC%9A%A9%20%ED%99%95%EC%9D%B8-a52b26)<br>/api/Tickets에서 인증을 거치지 않고 티켓 가져오기 기능에 접근해 데이터베이스 명령을 실행하면 관리자 비밀번호를 재설정하거나 티켓을 삭제할 수 있습니다.<br><sub>[CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)</sub>
-
-- 9.8 **Linux**<br>Linux 재단이 Linux와 Linux Kernel의 취약점 2건을 고쳤습니다. Linux 3.10과 3.12 계열에는 수정 버전이 없습니다.<br><sub>[CVE-2026-157840](https://nvd.nist.gov/vuln/detail/CVE-2026-157840) · 수정 버전: CVE-2026-157642 6.6.166, 6.12.123, 6.18.69 [외 8개](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356)</sub>
-
-- 9.8 **Apache Perl**<br>동적으로 할당한 메모리에서 정해진 범위를 벗어나는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>[CVE-2026-151086](https://nvd.nist.gov/vuln/detail/CVE-2026-151086) · 수정 버전: 2.0.15</sub>
-
-- 9.6 **UniFi OS**<br>Ubiquiti가 UniFi OS의 취약점 10건을 고쳤습니다. SQL 주입 취약점과 접근 권한을 확인하지 않는 취약점이 포함되어 있습니다.<br><sub>[CVE-2026-162355](https://nvd.nist.gov/vuln/detail/CVE-2026-162355) · 수정 버전: 6.1.13</sub>
-
-- 9.4 **Langfuse**<br>공유되는 객체의 속성을 외부에서 바꿀 수 있는 취약점이 있지만 세부 내용은 공개되지 않았습니다.<br><sub>[CVE-2026-160460](https://nvd.nist.gov/vuln/detail/CVE-2026-160460) · 수정 버전: 3.227.3, 4.106.0</sub>
+오늘은 새로 공개된 취약점이 없습니다. 최근 목록은 [1월 1일](news/2027-01-01.md) 자를 보세요.
 <!-- top:end -->
 
 ## 날짜별 목록
@@ -45,6 +35,7 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- news:start -->
 ### 2027년 1월
 
+- [1월 2일](news/2027-01-02.md): 발견된 취약점 없음
 - [1월 1일](news/2027-01-01.md): Halo Service Solutions HaloPSA 등 9건, 그중 Critical 5건과 High 4건
 
 ### 2026년 12월
@@ -92,10 +83,10 @@ KISA, CISA, GitHub Advisory, JVN에 새로 올라온 취약점을 매일 날짜�
 <!-- sources:start -->
 <table>
 <tr><th nowrap>출처</th><th nowrap>지역</th><th>수집 범위</th><th nowrap>오늘</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>5건</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>1건</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA 보호나라</b></a></td><td nowrap>한국</td><td>보안 업데이트 권고</td><td align="center" nowrap>0건</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>미국</td><td>실제 악용 확인</td><td align="center" nowrap>0건</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA 보안 권고</b></a></td><td nowrap>미국</td><td>산업제어시스템, 의료기기 포함</td><td align="center" nowrap>0건</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>3건</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>오픈소스</td><td>심각도 High 이상</td><td align="center" nowrap>0건</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>일본</td><td>일본 제품 중심</td><td align="center" nowrap>0건</td></tr>
 </table>
 <!-- sources:end -->

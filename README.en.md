@@ -8,7 +8,7 @@
 **[Get it by email](https://ai-turn.github.io/corvo/en/#subscribe)** · [Site](https://ai-turn.github.io/corvo/en/) · [Daily lists](#daily-lists) · [한국어](README.md)
 
 <!-- badges:start -->
-[![Today 9](https://img.shields.io/badge/Today-9-424242)](news/2027-01-01.en.md) [![Exploited 1](https://img.shields.io/badge/Exploited-1-a52b26)](news/2027-01-01.en.md) [![Total 415](https://img.shields.io/badge/Total-415-424242)](news/) [![Updated 01-01 08:30 KST](https://img.shields.io/badge/Updated-01--01%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
+[![Today 0](https://img.shields.io/badge/Today-0-424242)](news/2027-01-02.en.md) [![Exploited 0](https://img.shields.io/badge/Exploited-0-424242)](news/2027-01-02.en.md) [![Total 415](https://img.shields.io/badge/Total-415-424242)](news/) [![Updated 01-02 08:30 KST](https://img.shields.io/badge/Updated-01--02%2008%3A30%20KST-424242)](https://github.com/ai-turn/corvo/commits/main)
 <!-- badges:end -->
 
 </div>
@@ -21,23 +21,13 @@ New vulnerabilities from KISA, CISA, GitHub Advisory and JVN are listed by date 
 <!-- mail:end -->
 
 <!-- title:start -->
-## Vulnerabilities for Jan 1
+## Vulnerabilities for Jan 2
 <!-- title:end -->
 
 Actively exploited vulnerabilities (CISA KEV) come first, the rest by CVSS score.
 
 <!-- top:start -->
-Of the 9 new vulnerabilities on Jan 1, these come first: 1 actively exploited and 5 Critical. [See full list](news/2027-01-01.en.md)
-
-- 9.3 **Halo Service Solutions HaloPSA** · ![(!) Actively exploited](https://img.shields.io/badge/%28%21%29%20Actively%20exploited-a52b26)<br>The /api/Tickets endpoint lets someone access ticket import functions without logging in and run database commands to reset administrator passwords or delete tickets.<br><sub>[CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)</sub>
-
-- 9.8 **Linux**<br>The Linux Foundation fixed two flaws in Linux and Linux Kernel. No fixed versions are listed for the affected Linux 3.10 and 3.12 releases.<br><sub>[CVE-2026-157840](https://nvd.nist.gov/vuln/detail/CVE-2026-157840) · Fixed in: CVE-2026-157642 6.6.166, 6.12.123, 6.18.69 [and 8 more](https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356)</sub>
-
-- 9.8 **Apache Perl**<br>A flaw can cause access beyond the bounds of dynamically allocated memory, but details are not public.<br><sub>[CVE-2026-151086](https://nvd.nist.gov/vuln/detail/CVE-2026-151086) · Fixed in: 2.0.15</sub>
-
-- 9.6 **UniFi OS**<br>Ubiquiti fixed 10 flaws in UniFi OS. They include SQL injection and missing access checks.<br><sub>[CVE-2026-162355](https://nvd.nist.gov/vuln/detail/CVE-2026-162355) · Fixed in: 6.1.13</sub>
-
-- 9.4 **Langfuse**<br>A flaw allows changes to shared object properties, but details are not public.<br><sub>[CVE-2026-160460](https://nvd.nist.gov/vuln/detail/CVE-2026-160460) · Fixed in: 3.227.3, 4.106.0</sub>
+No new vulnerabilities were published today. See the list for [Jan 1](news/2027-01-01.en.md).
 <!-- top:end -->
 
 ## Daily lists
@@ -45,6 +35,7 @@ Of the 9 new vulnerabilities on Jan 1, these come first: 1 actively exploited an
 <!-- news:start -->
 ### January 2027
 
+- [Jan 2](news/2027-01-02.en.md): No vulnerabilities found
 - [Jan 1](news/2027-01-01.en.md): Halo Service Solutions HaloPSA and 8 more, including 5 Critical and 4 High
 
 ### December 2026
@@ -89,10 +80,10 @@ All daily lists are in the [news folder](news/).
 <!-- sources:start -->
 <table>
 <tr><th nowrap>Source</th><th nowrap>Region</th><th>Scope</th><th nowrap>Today</th></tr>
-<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>5</td></tr>
-<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>1</td></tr>
+<tr><td nowrap><a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133"><b>KISA KrCERT/CC</b></a></td><td nowrap>Korea</td><td>Security update notices</td><td align="center" nowrap>0</td></tr>
+<tr><td nowrap><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"><b>CISA KEV</b></a></td><td nowrap>US</td><td>Actively exploited</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://www.cisa.gov/news-events/cybersecurity-advisories"><b>CISA advisories</b></a></td><td nowrap>US</td><td>Industrial control systems and medical devices included</td><td align="center" nowrap>0</td></tr>
-<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>3</td></tr>
+<tr><td nowrap><a href="https://github.com/advisories"><b>GitHub Advisory</b></a></td><td nowrap>Open source</td><td>High severity and above</td><td align="center" nowrap>0</td></tr>
 <tr><td nowrap><a href="https://jvndb.jvn.jp/index.html"><b>JVN iPedia</b></a></td><td nowrap>Japan</td><td>Mostly Japanese products</td><td align="center" nowrap>0</td></tr>
 </table>
 <!-- sources:end -->
